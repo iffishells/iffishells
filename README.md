@@ -1,60 +1,162 @@
-# Hello there! 👋 - I am MUHAMMAD IFTIKHAR - aka [IFFISHELLS](https://iffishells.wordpress.com/) 🤖.
 
-## I am a Data Scientist and NLP Engineer!
-- Currently Junior AI Research Engineer at [DeepChain Solutions](https://www.deepchain.pk/)).
-- 🌱 Currently learning Deep Learning, Large Language Models, and MLops.
-### About Me:
-*I am an experienced AI Research Engineer in Pakistan with a strong background in machine learning,deep learning and Generative AI. I specialize in time series domain,Generative AI domain and have a proven track record of developing and implementing high-performance models to solve complex business problems. With over 2 years of experience in Data Science, I am adept at data preprocessing, feature engineering,model selection and model deployment. I have a passion for working in the AI field and always eager to take on new challenges. I am confident in my ability to apply my skills and experience to tackle complex AI problems and drive innovation. I am seeking a challenging role in the field of AI where I can continue to develop my skills and make a meaningful contribution to the industry.*
+# 👋 Hi, I’m **Muhammad Iftikhar (IFFISHELLS)**  
+### **AI Research Engineer | NLP & LLM Specialist | Multimodal AI | Federated & Edge Learning | MLOps**
 
-## **Work Experiene**
-### ***AI Consultant Islamabad, Pakistan***
-  *GENERATiVE AI ENGiNEER,FREELANCER Aug. 2023 ‑ Feb. 2024*
-  * *As a Generative AI Engineer, I worked on developing Generative AI solutions for the educational base system.Where their objective was to use
-the Generative AI Models for enhancing the learning capabilities.*
-  * *I have worked on two specific modules: Personalized Learning and Automated Grading and Feedback using LLM Models.*
-  * *Implemented initial solutions using pretrained Language Model (LLM) from Hugging Face.*
-  * *Provided solutions for the modules from initial stage to deployment using AWZ cloud services.*
-### ***DeepChain Solutions Islamabad, Pakistan***
- *JUNiOR AI RESEARCH ENGiNEER Oct. 2022 ‑ Present*
-  * *As a Junior AI Research Engineer at Deepchain solution company, working on developing AI solutions for various use cases in Industry 4.0.*
-  * *Specialize in time series forecasting and classification, with a focus on ensuring the robustness and optimization of the models.*
-  * *Trained various machine learning models for time series forecasting and classification, including DeepAR, ARIMA, TCN, and Transformer‑based
-    models like RNN and LSTM’s.Actively participated in the entire project lifecycle, from gathering requirements to data preparation, model training,
-    and optimization.*
-  * *Conducted thorough analysis and evaluation of the models to ensure their effectiveness and efficiency in solving complex business problems.*
-  * *Continuously kept up‑to‑date with the latest developments in the AI field and implemented best practices to improve model performance and
-accuracy.*
-### ***Dviz Technologies US‑Based, Remote***
-*JUNiOR NLP PYTHON DEVELOPER Feb.2022 ‑ Sept. 2022*
-  * *As a Junior Python Developer at Deviz Technologies, responsible for creating data‑driven applications to automate business functions.*
-  * *Proficient in using various tools for automation and web scraping, including Scrapy, Selenium, Playwright, Flask, and Django.*
-  * *Designed and implemented REST APIs to support data‑driven applications and ensure efficient data retrieval and manipulation.*
-  * *Collaborated with cross‑functional teams to gather requirements and understand business needs.*
-  * *Built and maintained automated testing frameworks to ensure that the code is thoroughly tested and error‑free.*
-  * *Continuously kept up‑to‑date with the latest developments in the Python ecosystem and implemented best practices to improve code quality
-  and maintainability.*
-### ***Fast University Pakistan***
-*TEACHER ASSiTANT & THEORY OF AUTOMATA Jan. 2020 ‑ Aug. 2021*
-* *As a Teacher Assistant for Theory of Automata, responsible for delivering lectures and facilitating discussions on topics related to web scraping,
-regular expressions, and automation tools.*
-* *Taught students how to use Beautiful Soup and Selenium for web scraping and data extraction, and provided hands‑on examples and exercises
-to reinforce their learning.*
-* *Designed and delivered lectures on regular expressions, covering topics such as pattern matching, character classes, and repetition operators,
-and checked assignments related to these topics.*
+I am an AI Research Engineer with hands-on experience designing, building, and deploying **scalable AI/ML systems**, working across **academic research**, **industry R&D**, and **cloud-based AI infrastructure**.  
+My expertise spans **Large Language Models (LLMs)**, **Generative AI**, **Federated Learning**, **Multimodal Systems**, **Time-Series Deep Learning**, and **Backend + MLOps engineering**.
 
+I am passionate about solving large-scale AI problems by bridging research, software engineering, and real-world deployment.
 
+---
 
+# 🚀 **Professional Experience**
 
-### Connect with me:
-- [LinkedIn](https://www.linkedin.com/in/iffishells/) 👨‍💼
-- [Instagram](https://www.instagram.com/m.iftikhar__/) 📸
-- [Facebook](https://www.facebook.com/iftikhar9m/) 📘
+---
 
-### Let's Talk:
-- 💬 Ask me about data science, natural language processing, or anything related to AI.
-- 📫 How to reach me: [iffishells@gmail.com](iffishells@gmail.com)
+## 🎓 **Graduate Research Assistant — Kyung Hee University (2025 – Present)**  
+**South Korea | Federated Learning, Edge AI, Privacy-Preserving ML**
 
-<!-- - 🤔 I’m looking for help with ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
- -->
+I conduct advanced research in **Federated Learning (FL)** focused on AI training across **resource-limited, geographically-distributed edge devices**.  
+My work addresses real-world challenges such as communication constraints, non-IID data, and satellite/LEO-based learning scenarios.
+
+### **Key Responsibilities**
+- Designing **communication-efficient FL algorithms** to reduce uplink/downlink latency.
+- Implementing **privacy-preserving learning mechanisms**, including:
+  - Differential Privacy (DP)
+  - Secure Multi‑Party Computation (SMPC)
+  - Homomorphic encryption techniques
+- Developing simulation frameworks using **PyTorch** and **TensorFlow Federated**.
+- Studying robustness under **client dropouts, device mobility, and non-IID distributions**.
+
+### **Research Focus Areas**
+- LEO satellite‑based federated learning  
+- Split Learning + Federated Distillation  
+- Communication-efficient gradient compression  
+- Secure and scalable FL protocols  
+
+---
+
+## 🤖 **Python AI R&D Engineer | Backend Engineer — Noctal (Dec 2024 – Oct 2025)**  
+**USA (Remote) | Multimodal AI Systems, Backend, MLOps**
+
+At Noctal, I led the architecture and development of **advanced AI pipelines**, scalable microservices, and production-ready backends for multimodal AI applications involving **audio, vision, and text**.
+
+### **Key Achievements**
+- Deployed state-of-the-art models:
+  - **Vision Transformers (ViT)**
+  - **Audio Spectrogram Transformers (AST)**
+  - **Stable Diffusion** for text-to-image generation
+- Built multimodal **RAG** systems combining:
+  - Audio embeddings  
+  - Video frame understanding  
+  - Text retrieval + LLM reasoning  
+- Engineered vector search systems using **FAISS, Pinecone, Weaviate**.
+- Designed full backend pipelines using:
+  - **FastAPI**, **Django**, **GCP (Vertex AI)**, **Docker**, **Kubernetes**
+- Optimized large-scale inference on **GKE Autopilot with GPU/TPU** nodes.
+
+### **Core Responsibilities**
+- Leading AI/ML microservice development
+- Architecting cloud-ready AI pipelines
+- LLM fine-tuning and domain adaptation
+- High-performance model inference engineering
+- Building scalable backend + infrastructure for AI products
+
+---
+
+## 🧠 **AI Consultant — JanBark Technologies (Nov 2023 – Feb 2025)**  
+**Islamabad (Remote) | Mobile AI, CV, Diffusion Models, AWS**
+
+I led the AI initiatives to build next-generation mobile AI applications, from research and prototyping to deployment.
+
+### **Major Deliverables**
+- Developed end-to-end AI tools for:
+  - Face swapping  
+  - Image enhancement  
+  - Edge detection using YOLO  
+  - Image scanning and classification  
+  - Text-to-image generation using diffusion models  
+- Built scalable cloud inference systems using **AWS Lambda**, **AWS Kubernetes**, **CI/CD pipelines**.
+- Conducted research on **quantization**, enabling high-performance on-device LLMs.
+- Reduced cloud API expenses by **migrating to in-house ML models**.
+- Mentored developers for AI integration into mobile apps.
+
+---
+
+## ⚙️ **Machine Learning Engineer — RevolveAI (Dec 2023 – Jan 2025)**  
+**Islamabad | NLP, Computer Vision, RAG, Time-Series ML**
+
+Worked on multiple domain-specific AI applications, focusing on NLP, CV, and predictive analytics.
+
+### **Key Projects**
+- **NolixAI**  
+  Edge-device AI (TensorFlow Lite, CNNs, Raspberry Pi) for leak detection and embedded automation.
+- **Oddson**  
+  NLP + LLM-based RAG chatbot using:
+  - FastAPI  
+  - Pinecone vector DB  
+  - MongoDB + Redis  
+  - AWS services  
+- **Caroogle**  
+  Vehicle data scraping + ML-based price prediction, risk analysis, and recommendation system.
+
+---
+
+## 🔬 **Junior AI Engineer — DeepChain (Oct 2022 – Nov 2023)**  
+**Islamabad | Time-Series ML, Forecasting, Industrial AI**
+
+Focused on building AI systems for **Industry 4.0**, especially time-series forecasting and anomaly detection.
+
+### **Models & Techniques**
+- DeepAR  
+- ARIMA  
+- XGBoost  
+- TCN  
+- Transformer-based models (TFT, Informer)  
+- RNN/LSTM-based forecasting  
+
+### **Contributions**
+- Built full ML pipelines: data → modeling → deployment  
+- Collected and analyzed accelerometer data for anomaly detection  
+- Developed forecasting systems for manufacturing supply chains  
+- Created generative AI-based reporting pipelines  
+- Ensured robustness and optimization of deployed AI models  
+
+---
+
+# 🧩 **Core Skills & Expertise**
+
+### **AI & Machine Learning**
+- Large Language Models (LLMs)  
+- NLP, Tokenization, Embeddings  
+- Generative AI (Diffusion Models, LLM Fine-Tuning)  
+- Vision Transformers, CNNs, AST  
+- Time-Series Forecasting (DeepAR, TCN, TFT)  
+- Federated Learning (FL), Split Learning, Knowledge Distillation  
+- Multimodal AI (audio + vision + text)
+
+### **Backend & MLOps**
+- FastAPI, Django, Flask  
+- Docker, Kubernetes, GKE Autopilot  
+- AWS (Lambda, S3, EC2, EKS)  
+- GCP (Vertex AI, GKE, Cloud Run)  
+- CI/CD, GitHub Actions  
+
+### **Data & Infrastructure**
+- Pinecone, Weaviate, FAISS  
+- MongoDB, MySQL, Redis  
+- Ray, Celery task queues  
+- Web scraping: Playwright, Selenium, Scrapy  
+
+### **Programming & Tools**
+- Python  
+- PyTorch, TensorFlow, Hugging Face  
+- ONNX Runtime, TensorRT  
+- RAG frameworks, prompt engineering  
+
+---
+
+# 🌍 **Connect With Me**
+- **LinkedIn:** https://www.linkedin.com/in/iffishells/  
+- **Portfolio:** https://iffishells.wordpress.com/  
+- **Email:** iffiskhells@gmail.com  

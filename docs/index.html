@@ -55,6 +55,7 @@
       <h2 id="news">News</h2>
       <ul class="news">
         <li><time datetime="2026-11">Nov 2026</time><span>Paper on asynchronous orbit-level federated learning for LEO satellite constellations published at the KICS Fall Conference 2026.</span></li>
+        <li><time datetime="2025-10">Oct 2025</time><span>Released a <a href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge">PyTorch re-implementation of SplitGP</a>, a federated split learning method (IEEE TMC 2024).</span></li>
         <li><time datetime="2025-09">Sep 2025</time><span>Joined the WIN Lab at Kyung Hee University as an M.S. student.</span></li>
       </ul>
     </section>
@@ -72,13 +73,48 @@
 
     <section aria-labelledby="pubs">
       <h2 id="pubs">Publications</h2>
+      <!-- As papers come, add groups above this one in this order, numbered J1, C1, P1...:
+           Journal Papers · International Conference Papers · Under Review / Preprints -->
+      <p class="pubtype">Domestic Conference Papers</p>
       <ol class="pubs">
         <li>
+          <span class="pid">[D1]</span>
+          <div>
           <p class="title">Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations</p>
           <p class="authors"><strong>M. Iftikhar</strong> and M. Choi</p>
           <p class="venue"><em>Proc. KICS Fall Conference</em>, South Korea, Nov. 2026</p>
+          <!-- Add once you have them: <a href="papers/kics2026.pdf">PDF</a> · <a href="...">Code</a> · <a href="...">Slides</a> -->
+          <details class="bib">
+            <summary>BibTeX</summary>
+<pre>@inproceedings{iftikhar2026async,
+  title     = {Asynchronous Orbit-Level Federated Learning
+               in {LEO} Satellite Constellations},
+  author    = {Iftikhar, Muhammad and Choi, Minseok},
+  booktitle = {Proceedings of the KICS Fall Conference},
+  address   = {South Korea},
+  month     = nov,
+  year      = {2026}
+}</pre>
+          </details>
+          </div>
         </li>
       </ol>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Research Projects</h2>
+      <div class="entry">
+        <div class="head"><h3>Federated Split Learning with Joint Personalization–Generalization</h3><span class="when">Sep – Oct 2025</span></div>
+        <p>
+          PyTorch re-implementation of SplitGP
+          (<a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a>):
+          clients train a feature extractor with an auxiliary classifier for personalization, the server
+          trains the remaining layers for generalization, and at inference clients offload low-confidence
+          samples to the server by an entropy threshold. Includes sweeps over the personalization weight λ,
+          the loss weight γ and the entropy threshold on non-IID MNIST, Fashion-MNIST and CIFAR-10.
+        </p>
+        <p class="proj-links"><a href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge">Code</a></p>
+      </div>
     </section>
 
     <section aria-labelledby="edu">

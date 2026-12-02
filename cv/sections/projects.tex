@@ -1,0 +1,28 @@
+%-------------------------------------------------------------------------------
+%	SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Research Projects}
+
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%-------------------------------------------------------------------------------
+% Add the code for your KICS paper here once it is public, with a key result.
+\begin{cventries}
+
+%---------------------------------------------------------
+  \cventry
+    {Re-implementation of SplitGP (Han et al., IEEE TMC 2024) in PyTorch} % Role / type
+    {Federated Split Learning with Joint Personalization--Generalization} % Title
+    {} % Location
+    {Sep. -- Oct. 2025} % Date(s)
+    {
+      \begin{cvitems}
+        \item {Implemented federated split learning in which each client trains a feature extractor with an auxiliary classifier for personalization, and the server trains the remaining layers for generalization; at inference, clients offload low-confidence samples to the server by an entropy threshold.}
+        \item {Built experiment sweeps over the personalization weight $\lambda$, the client/server loss weight $\gamma$ and the entropy threshold, on non-IID MNIST, Fashion-MNIST and CIFAR-10 (VGG-11).}
+        \item {Code: \href{https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge}{github.com/iffishells/FL-JointPG}}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\end{cventries}

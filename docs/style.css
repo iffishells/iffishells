@@ -138,8 +138,17 @@ p { margin: 0 0 0.9rem; }
 }
 
 /* Publications */
-.pubs { margin: 0; padding-left: 1.4rem; }
-.pubs li::marker { color: var(--muted); }
+.pubtype {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.pubs { margin: 0 0 1rem; padding: 0; list-style: none; }
+.pubs li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.25rem; }
+.pubs .pid { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
 .pubs p { margin: 0; }
 .pubs .title { font-weight: 600; }
 .pubs .authors, .pubs .venue { color: var(--muted); font-size: 0.95rem; }
@@ -147,6 +156,36 @@ p { margin: 0 0 0.9rem; }
 
 /* Education & experience */
 .entry { margin-bottom: 1.1rem; }
+/* BibTeX toggle and per-item links */
+.bib { margin-top: 0.35rem; font-size: 0.85rem; }
+.bib summary {
+  display: inline-block;
+  cursor: pointer;
+  color: var(--accent);
+  list-style: none;
+  padding: 0.05rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.bib summary::-webkit-details-marker { display: none; }
+.bib pre {
+  margin: 0.5rem 0 0;
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  background: var(--tag-bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.proj-links a {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
 .entry .head {
   display: flex;
   justify-content: space-between;

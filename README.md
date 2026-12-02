@@ -15,6 +15,8 @@ I am passionate about solving large-scale AI problems by bridging research, soft
 
 - **M. Iftikhar** and M. Choi, "Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations," *Proc. KICS Fall Conference*, South Korea, Nov. 2026.
 
+**Research code:** [FL-JointPG](https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge) — PyTorch re-implementation of SplitGP, federated split learning with joint personalization–generalization (IEEE TMC 2024).
+
 ---
 
 # 🚀 **Professional Experience**

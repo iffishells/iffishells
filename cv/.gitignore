@@ -1,0 +1,14 @@
+# Private details (phone number) - never commit
+personal.tex
+
+# PDFs are build outputs; the public copy is committed under docs/
+*.pdf
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv

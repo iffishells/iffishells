@@ -2,10 +2,18 @@
 # 👋 Hi, I’m **Muhammad Iftikhar (IFFISHELLS)**  
 ### **AI Research Engineer | NLP & LLM Specialist | Multimodal AI | Federated & Edge Learning | MLOps**
 
+🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 🎓 Currently applying for **PhD positions** in federated & distributed learning
+
 I am an AI Research Engineer with hands-on experience designing, building, and deploying **scalable AI/ML systems**, working across **academic research**, **industry R&D**, and **cloud-based AI infrastructure**.  
 My expertise spans **Large Language Models (LLMs)**, **Generative AI**, **Federated Learning**, **Multimodal Systems**, **Time-Series Deep Learning**, and **Backend + MLOps engineering**.
 
 I am passionate about solving large-scale AI problems by bridging research, software engineering, and real-world deployment.
+
+---
+
+# 📄 **Publications**
+
+- **M. Iftikhar** and M. Choi, "Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations," *Proc. KICS Fall Conference*, South Korea, Nov. 2026.
 
 ---
 
@@ -14,7 +22,8 @@ I am passionate about solving large-scale AI problems by bridging research, soft
 ---
 
 ## 🎓 **Graduate Research Assistant — Kyung Hee University (2025 – Present)**  
-**South Korea | Federated Learning, Edge AI, Privacy-Preserving ML**
+**[Wireless Intelligent Networks (WIN) Lab](https://sites.google.com/view/minseokchoi) · Advisor: Prof. Minseok Choi**  
+**South Korea | Federated Split Learning, Distributed Learning, Edge AI**
 
 I conduct advanced research in **Federated Learning (FL)** focused on AI training across **resource-limited, geographically-distributed edge devices**.  
 My work addresses real-world challenges such as communication constraints, non-IID data, and satellite/LEO-based learning scenarios.
@@ -29,6 +38,7 @@ My work addresses real-world challenges such as communication constraints, non-I
 - Studying robustness under **client dropouts, device mobility, and non-IID distributions**.
 
 ### **Research Focus Areas**
+- Federated split learning (FSL) and distributed learning  
 - LEO satellite‑based federated learning  
 - Split Learning + Federated Distillation  
 - Communication-efficient gradient compression  
@@ -36,7 +46,7 @@ My work addresses real-world challenges such as communication constraints, non-I
 
 ---
 
-## 🤖 **Python AI R&D Engineer | Backend Engineer — Noctal (Dec 2024 – Oct 2025)**  
+## 🤖 **Senior Python AI R&D Engineer | Backend Engineer — Noctal (Dec 2024 – Oct 2025)**  
 **USA (Remote) | Multimodal AI Systems, Backend, MLOps**
 
 At Noctal, I led the architecture and development of **advanced AI pipelines**, scalable microservices, and production-ready backends for multimodal AI applications involving **audio, vision, and text**.
@@ -157,6 +167,7 @@ Focused on building AI systems for **Industry 4.0**, especially time-series fore
 ---
 
 # 🌍 **Connect With Me**
+- **Website:** https://iffishells.github.io/iffishells/  
+- **CV:** [Muhammad_Iftikhar_CV.pdf](docs/Muhammad_Iftikhar_CV.pdf)  
 - **LinkedIn:** https://www.linkedin.com/in/iffishells/  
-- **Portfolio:** https://iffishells.wordpress.com/  
-- **Email:** iffiskhells@gmail.com  
+- **Email:** iffishells@gmail.com · m.iftikhar@khu.ac.kr (academic)  

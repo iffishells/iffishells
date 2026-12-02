@@ -1,33 +1,23 @@
 
-# 👋 Hi, I’m **Muhammad Iftikhar (IFFISHELLS)**  
-### **AI Research Engineer | NLP & LLM Specialist | Multimodal AI | Federated & Edge Learning | MLOps**
+# 👋 Hi, I'm **Muhammad Iftikhar**
+### Graduate Researcher @ [WIN Lab](https://sites.google.com/view/minseokchoi), Kyung Hee University · Federated Split Learning & Distributed AI
 
-🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 🎓 Currently applying for **PhD positions** in federated & distributed learning
+I research **federated split learning** and **distributed learning** for resource-constrained devices and networks: how to split, schedule and aggregate model training across edge clients, servers and LEO satellites when bandwidth is limited, data is non-IID and connectivity is intermittent.
+Before graduate school I spent three years in industry as an AI/ML engineer, building and deploying models for multimodal AI, on-device inference and time-series forecasting.
 
-I am an AI Research Engineer with hands-on experience designing, building, and deploying **scalable AI/ML systems**, working across **academic research**, **industry R&D**, and **cloud-based AI infrastructure**.  
-My expertise spans **Large Language Models (LLMs)**, **Generative AI**, **Federated Learning**, **Multimodal Systems**, **Time-Series Deep Learning**, and **Backend + MLOps engineering**.
+🎓 **Currently applying for PhD positions** in federated and distributed learning.
 
-I am passionate about solving large-scale AI problems by bridging research, software engineering, and real-world deployment.
-
----
-
-# 📄 **Publications**
-
-- **M. Iftikhar** and M. Choi, "Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations," *Proc. KICS Fall Conference*, South Korea, Nov. 2026.
-
-**Research code:** [FL-JointPG](https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge) — PyTorch re-implementation of SplitGP, federated split learning with joint personalization–generalization (IEEE TMC 2024).
+🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/iffishells/)** · ✉️ **m.iftikhar@khu.ac.kr**
 
 ---
 
-# 🚀 **Professional Experience**
+# 🔬 **Research**
 
----
-
-## 🎓 **Graduate Research Assistant — Kyung Hee University (2025 – Present)**  
+## 🎓 **Graduate Research Assistant — Kyung Hee University (Sep 2025 – Present)**
 **[Wireless Intelligent Networks (WIN) Lab](https://sites.google.com/view/minseokchoi) · Advisor: Prof. Minseok Choi**  
 **South Korea | Federated Split Learning, Distributed Learning, Edge AI**
 
-I conduct advanced research in **Federated Learning (FL)** focused on AI training across **resource-limited, geographically-distributed edge devices**.  
+I conduct research in **Federated Learning (FL)** focused on AI training across **resource-limited, geographically-distributed edge devices**.  
 My work addresses real-world challenges such as communication constraints, non-IID data, and satellite/LEO-based learning scenarios.
 
 ### **Key Responsibilities**
@@ -46,10 +36,25 @@ My work addresses real-world challenges such as communication constraints, non-I
 - Communication-efficient gradient compression  
 - Secure and scalable FL protocols  
 
+## 📄 **Publications**
+
+- **M. Iftikhar** and M. Choi, "Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations," *Proc. KICS Fall Conference*, South Korea, Nov. 2026.
+
+## 💻 **Research Code**
+
+- **[FL-JointPG](https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge)** — PyTorch re-implementation of SplitGP, federated split learning with joint personalization–generalization and entropy-based selective offloading ([IEEE TMC 2024](https://doi.org/10.1109/TMC.2023.3331690)).
+
 ---
 
-## 🤖 **Senior Python AI R&D Engineer | Backend Engineer — Noctal (Dec 2024 – Oct 2025)**  
+# 🚀 **Industry Experience**
+
+## 🤖 **Senior Python AI R&D Engineer | Backend Engineer — Noctal (Dec 2024 – Oct 2025)**
 **USA (Remote) | Multimodal AI Systems, Backend, MLOps**
+
+Team lead on AI infrastructure projects: auto-scaling AI microservices and distributed model deployment on GKE Autopilot with L4 GPUs; multimodal AI pipelines across **audio, vision, and text**.
+
+<details>
+<summary><b>Details</b></summary>
 
 At Noctal, I led the architecture and development of **advanced AI pipelines**, scalable microservices, and production-ready backends for multimodal AI applications involving **audio, vision, and text**.
 
@@ -74,10 +79,15 @@ At Noctal, I led the architecture and development of **advanced AI pipelines**, 
 - High-performance model inference engineering
 - Building scalable backend + infrastructure for AI products
 
----
+</details>
 
-## 🧠 **AI Consultant — JanBark Technologies (Nov 2023 – Feb 2025)**  
+## 🧠 **AI Consultant — JanBark Technologies (Nov 2023 – Feb 2025)**
 **Islamabad (Remote) | Mobile AI, CV, Diffusion Models, AWS**
+
+Model quantization for on-device LLMs, and AI features for mobile apps from research and prototyping to deployment.
+
+<details>
+<summary><b>Details</b></summary>
 
 I led the AI initiatives to build next-generation mobile AI applications, from research and prototyping to deployment.
 
@@ -93,10 +103,15 @@ I led the AI initiatives to build next-generation mobile AI applications, from r
 - Reduced cloud API expenses by **migrating to in-house ML models**.
 - Mentored developers for AI integration into mobile apps.
 
----
+</details>
 
-## ⚙️ **Machine Learning Engineer — RevolveAI (Dec 2023 – Jan 2025)**  
+## ⚙️ **Machine Learning Engineer — RevolveAI (Dec 2023 – Jan 2025)**
 **Islamabad | NLP, Computer Vision, RAG, Time-Series ML**
+
+Edge-device AI on Raspberry Pi, an LLM-based RAG chatbot, and ML-based vehicle price prediction.
+
+<details>
+<summary><b>Details</b></summary>
 
 Worked on multiple domain-specific AI applications, focusing on NLP, CV, and predictive analytics.
 
@@ -112,10 +127,15 @@ Worked on multiple domain-specific AI applications, focusing on NLP, CV, and pre
 - **Caroogle**  
   Vehicle data scraping + ML-based price prediction, risk analysis, and recommendation system.
 
----
+</details>
 
-## 🔬 **Junior AI Engineer — DeepChain (Oct 2022 – Nov 2023)**  
+## 🔬 **Junior AI Engineer — DeepChain (Oct 2022 – Nov 2023)**
 **Islamabad | Time-Series ML, Forecasting, Industrial AI**
+
+Time-series forecasting and anomaly detection for **Industry 4.0** manufacturing.
+
+<details>
+<summary><b>Details</b></summary>
 
 Focused on building AI systems for **Industry 4.0**, especially time-series forecasting and anomaly detection.
 
@@ -134,37 +154,16 @@ Focused on building AI systems for **Industry 4.0**, especially time-series fore
 - Created generative AI-based reporting pipelines  
 - Ensured robustness and optimization of deployed AI models  
 
+</details>
+
 ---
 
-# 🧩 **Core Skills & Expertise**
+# 🧩 **Skills**
 
-### **AI & Machine Learning**
-- Large Language Models (LLMs)  
-- NLP, Tokenization, Embeddings  
-- Generative AI (Diffusion Models, LLM Fine-Tuning)  
-- Vision Transformers, CNNs, AST  
-- Time-Series Forecasting (DeepAR, TCN, TFT)  
-- Federated Learning (FL), Split Learning, Knowledge Distillation  
-- Multimodal AI (audio + vision + text)
-
-### **Backend & MLOps**
-- FastAPI, Django, Flask  
-- Docker, Kubernetes, GKE Autopilot  
-- AWS (Lambda, S3, EC2, EKS)  
-- GCP (Vertex AI, GKE, Cloud Run)  
-- CI/CD, GitHub Actions  
-
-### **Data & Infrastructure**
-- Pinecone, Weaviate, FAISS  
-- MongoDB, MySQL, Redis  
-- Ray, Celery task queues  
-- Web scraping: Playwright, Selenium, Scrapy  
-
-### **Programming & Tools**
-- Python  
-- PyTorch, TensorFlow, Hugging Face  
-- ONNX Runtime, TensorRT  
-- RAG frameworks, prompt engineering  
+- **AI & ML:** federated & split learning, knowledge distillation, LLMs, NLP (tokenization, embeddings), generative AI (diffusion models, LLM fine-tuning), Vision Transformers, CNNs, AST, multimodal AI (audio + vision + text), time-series forecasting (DeepAR, TCN, TFT)
+- **Programming & tools:** Python, PyTorch, TensorFlow, TensorFlow Federated, Hugging Face, ONNX Runtime, TensorRT, RAG frameworks, prompt engineering
+- **Backend & MLOps:** FastAPI, Django, Flask, Docker, Kubernetes, GKE Autopilot, AWS (Lambda, S3, EC2, EKS), GCP (Vertex AI, GKE, Cloud Run), CI/CD, GitHub Actions
+- **Data & infrastructure:** Pinecone, Weaviate, FAISS, MongoDB, MySQL, Redis, Ray, Celery, Playwright, Selenium, Scrapy
 
 ---
 

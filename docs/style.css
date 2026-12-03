@@ -755,13 +755,20 @@ img { max-width: 100%; }
 }
 .role-row + .role-row { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
 .when { margin: 2px 0 0; color: var(--muted); font-size: 0.88rem; font-variant-numeric: tabular-nums; }
-.role-row h3 { margin: 0 0 8px; font-size: 1.1rem; font-weight: 700; }
+.role-row h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
 .org-link { margin: -4px 0 8px; font-size: 0.92rem; }
 .medal {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-left: 8px;
   padding: 2px 9px;
   border: 1px solid #b8860b;
   border-radius: var(--radius);

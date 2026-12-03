@@ -39,8 +39,8 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 
 # 🎓 **Education**
 
-- **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · WIN Lab, advisor Prof. Minseok Choi
-- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad (2018 – 2022) · 🥇 Two semester gold medals (top SGPA) · Final-year project: text-to-speech synthesis for Pashto
+- **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · 🏆 Fully funded scholarship · WIN Lab, advisor Prof. Minseok Choi
+- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad (2018 – 2022) · 🥇 Two semester gold medals (SGPA) · Final-year project: text-to-speech synthesis for Pashto
 
 ---
 

@@ -1,4 +1,3 @@
-
 # 👋 Hi, I'm **Muhammad Iftikhar**
 ### Graduate Researcher @ [WIN Lab](https://sites.google.com/view/minseokchoi), Kyung Hee University · Federated Split Learning & Distributed AI
 
@@ -7,7 +6,7 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 
 🎓 **Currently applying for PhD positions** in federated and distributed learning.
 
-🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/iffishells/)** · ✉️ **m.iftikhar@khu.ac.kr**
+🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/iffishells/)** · ✉️ **m.iftikhar@khu.ac.kr** · 💻 **[GitHub](https://github.com/iffishells)**
 
 ---
 
@@ -17,24 +16,16 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 **[Wireless Intelligent Networks (WIN) Lab](https://sites.google.com/view/minseokchoi) · Advisor: Prof. Minseok Choi**  
 **South Korea | Federated Split Learning, Distributed Learning, Edge AI**
 
-I conduct research in **Federated Learning (FL)** focused on AI training across **resource-limited, geographically-distributed edge devices**.  
-My work addresses real-world challenges such as communication constraints, non-IID data, and satellite/LEO-based learning scenarios.
+- **Federated split learning (FSL):** splitting models between resource-limited edge clients and a server so clients can train collaboratively with less on-device computation.
+- **LEO satellite FL:** proposed an asynchronous, orbit-level federated learning scheme for LEO satellite constellations (KICS Fall Conference 2026).
+- **Communication-efficient training:** gradient compression and split learning with federated distillation to reduce uplink and downlink cost.
+- **Robustness:** evaluating non-IID data, client dropout and device mobility with simulation frameworks in **PyTorch** and **TensorFlow Federated**.
 
-### **Key Responsibilities**
-- Designing **communication-efficient FL algorithms** to reduce uplink/downlink latency.
-- Implementing **privacy-preserving learning mechanisms**, including:
-  - Differential Privacy (DP)
-  - Secure Multi‑Party Computation (SMPC)
-  - Homomorphic encryption techniques
-- Developing simulation frameworks using **PyTorch** and **TensorFlow Federated**.
-- Studying robustness under **client dropouts, device mobility, and non-IID distributions**.
-
-### **Research Focus Areas**
-- Federated split learning (FSL) and distributed learning  
-- LEO satellite‑based federated learning  
-- Split Learning + Federated Distillation  
-- Communication-efficient gradient compression  
-- Secure and scalable FL protocols  
+### **Research Interests**
+- Federated split learning and distributed learning
+- LEO satellite-based federated learning
+- Split learning + federated distillation
+- Gradient compression and distributed inference at the wireless edge
 
 ## 📄 **Publications**
 
@@ -46,9 +37,16 @@ My work addresses real-world challenges such as communication constraints, non-I
 
 ---
 
+# 🎓 **Education**
+
+- **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · WIN Lab, advisor Prof. Minseok Choi
+- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad (2018 – 2022) · Final-year project: text-to-speech synthesis for Pashto
+
+---
+
 # 🚀 **Industry Experience**
 
-## 🤖 **Senior Python AI R&D Engineer | Backend Engineer — Noctal (Dec 2024 – Oct 2025)**
+## 🤖 **Senior Python AI R&D Engineer — Noctal (Dec 2024 – Oct 2025)**
 **USA (Remote) | Multimodal AI Systems, Backend, MLOps**
 
 Team lead on AI infrastructure projects: auto-scaling AI microservices and distributed model deployment on GKE Autopilot with L4 GPUs; multimodal AI pipelines across **audio, vision, and text**.
@@ -70,12 +68,12 @@ At Noctal, I led the architecture and development of **advanced AI pipelines**, 
 - Engineered vector search systems using **FAISS, Pinecone, Weaviate**.
 - Designed full backend pipelines using:
   - **FastAPI**, **Django**, **GCP (Vertex AI)**, **Docker**, **Kubernetes**
-- Optimized large-scale inference on **GKE Autopilot with GPU/TPU** nodes.
+- Optimized large-scale inference on **GKE Autopilot with L4 GPU** nodes.
 
 ### **Core Responsibilities**
 - Leading AI/ML microservice development
 - Architecting cloud-ready AI pipelines
-- LLM fine-tuning and domain adaptation
+- Generative modeling (conditional flow matching, Stable Diffusion) and local LLM fine-tuning for domain-specific tasks
 - High-performance model inference engineering
 - Building scalable backend + infrastructure for AI products
 
@@ -95,10 +93,10 @@ I led the AI initiatives to build next-generation mobile AI applications, from r
 - Developed end-to-end AI tools for:
   - Face swapping  
   - Image enhancement  
-  - Edge detection using YOLO  
+  - Object detection using YOLO  
   - Image scanning and classification  
   - Text-to-image generation using diffusion models  
-- Built scalable cloud inference systems using **AWS Lambda**, **AWS Kubernetes**, **CI/CD pipelines**.
+- Built scalable cloud inference systems using **AWS Lambda**, **Amazon EKS**, **CI/CD pipelines**.
 - Conducted research on **quantization**, enabling high-performance on-device LLMs.
 - Reduced cloud API expenses by **migrating to in-house ML models**.
 - Mentored developers for AI integration into mobile apps.
@@ -160,8 +158,8 @@ Focused on building AI systems for **Industry 4.0**, especially time-series fore
 
 # 🧩 **Skills**
 
-- **AI & ML:** federated & split learning, knowledge distillation, LLMs, NLP (tokenization, embeddings), generative AI (diffusion models, LLM fine-tuning), Vision Transformers, CNNs, AST, multimodal AI (audio + vision + text), time-series forecasting (DeepAR, TCN, TFT)
-- **Programming & tools:** Python, PyTorch, TensorFlow, TensorFlow Federated, Hugging Face, ONNX Runtime, TensorRT, RAG frameworks, prompt engineering
+- **AI & ML:** federated & split learning, knowledge distillation, LLMs, NLP, generative AI (diffusion models, flow matching, LLM fine-tuning), Vision Transformers, CNNs, Audio Spectrogram Transformers, multimodal AI (audio + vision + text), time-series forecasting (DeepAR, TCN, TFT)
+- **Programming & tools:** Python, SQL, PyTorch, TensorFlow, TensorFlow Federated, TensorFlow Lite, Hugging Face, ONNX Runtime, TensorRT, RAG frameworks, prompt engineering
 - **Backend & MLOps:** FastAPI, Django, Flask, Docker, Kubernetes, GKE Autopilot, AWS (Lambda, S3, EC2, EKS), GCP (Vertex AI, GKE, Cloud Run), CI/CD, GitHub Actions
 - **Data & infrastructure:** Pinecone, Weaviate, FAISS, MongoDB, MySQL, Redis, Ray, Celery, Playwright, Selenium, Scrapy
 
@@ -171,4 +169,4 @@ Focused on building AI systems for **Industry 4.0**, especially time-series fore
 - **Website:** https://iffishells.github.io/iffishells/  
 - **CV:** [Muhammad_Iftikhar_CV.pdf](docs/Muhammad_Iftikhar_CV.pdf)  
 - **LinkedIn:** https://www.linkedin.com/in/iffishells/  
-- **Email:** iffishells@gmail.com · m.iftikhar@khu.ac.kr (academic)  
+- **Email:** m.iftikhar@khu.ac.kr (academic) · iffishells@gmail.com  

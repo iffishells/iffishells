@@ -6,7 +6,7 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 
 🎓 **Currently applying for PhD positions** in federated and distributed learning.
 
-🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/iffishells/)** · ✉️ **m.iftikhar@khu.ac.kr** · 💻 **[GitHub](https://github.com/iffishells)**
+🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/iffishells/)** · ✉️ **iffishells@gmail.com** · 💻 **[GitHub](https://github.com/iffishells)**
 
 ---
 
@@ -39,15 +39,17 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 
 # 🎓 **Education**
 
-- **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · WIN Lab, advisor Prof. Minseok Choi
-- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad (2018 – 2022) · Final-year project: text-to-speech synthesis for Pashto
+- **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · 🏆 Fully funded scholarship · WIN Lab, advisor Prof. Minseok Choi
+- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Peshawar (2018 – 2022) · 🥇 Gold Medalist · Certificate of Distinction (3rd position, Fall 2021) · Teaching Assistant, Theory of Automata · Final-year project: text-to-speech synthesis for Pashto
 
 ---
 
 # 🚀 **Industry Experience**
 
 ## 🤖 **Senior Python AI R&D Engineer — Noctal (Dec 2024 – Oct 2025)**
-**USA (Remote) | Multimodal AI Systems, Backend, MLOps**
+**Los Angeles, USA (Remote) | AI Sound Design for Video, Multimodal AI, MLOps**
+
+[Noctal](https://www.noctal.xyz/) builds an AI sound-design platform that places sound effects in sync with the action in a video ($1.8M seed round, 2025).
 
 Team lead on AI infrastructure projects: auto-scaling AI microservices and distributed model deployment on GKE Autopilot with L4 GPUs; multimodal AI pipelines across **audio, vision, and text**.
 
@@ -103,7 +105,7 @@ I led the AI initiatives to build next-generation mobile AI applications, from r
 
 </details>
 
-## ⚙️ **Machine Learning Engineer — RevolveAI (Dec 2023 – Jan 2025)**
+## ⚙️ **Machine Learning Engineer — RevolveAI (Oct 2023 – Oct 2024)**
 **Islamabad | NLP, Computer Vision, RAG, Time-Series ML**
 
 Edge-device AI on Raspberry Pi, an LLM-based RAG chatbot, and ML-based vehicle price prediction.
@@ -127,7 +129,7 @@ Worked on multiple domain-specific AI applications, focusing on NLP, CV, and pre
 
 </details>
 
-## 🔬 **Junior AI Engineer — DeepChain (Oct 2022 – Nov 2023)**
+## 🔬 **AI Research Engineer — DeepChain (Oct 2022 – Nov 2023)**
 **Islamabad | Time-Series ML, Forecasting, Industrial AI**
 
 Time-series forecasting and anomaly detection for **Industry 4.0** manufacturing.
@@ -169,4 +171,4 @@ Focused on building AI systems for **Industry 4.0**, especially time-series fore
 - **Website:** https://iffishells.github.io/iffishells/  
 - **CV:** [Muhammad_Iftikhar_CV.pdf](docs/Muhammad_Iftikhar_CV.pdf)  
 - **LinkedIn:** https://www.linkedin.com/in/iffishells/  
-- **Email:** m.iftikhar@khu.ac.kr (academic) · iffishells@gmail.com  
+- **Email:** iffishells@gmail.com · m.iftikhar@khu.ac.kr (academic)  

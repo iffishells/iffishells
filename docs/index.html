@@ -13,6 +13,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f1b2d">
   <link rel="canonical" href="https://iffishells.github.io/iffishells/">
   <script type="application/ld+json">
   {
@@ -20,6 +21,7 @@
     "@type": "Person",
     "name": "Muhammad Iftikhar",
     "url": "https://iffishells.github.io/iffishells/",
+    "image": "https://iffishells.github.io/iffishells/images/profile.jpg",
     "jobTitle": "Graduate Research Assistant",
     "affiliation": {
       "@type": "Organization",
@@ -34,84 +36,241 @@
     "sameAs": ["https://github.com/iffishells", "https://www.linkedin.com/in/iffishells/"]
   }
   </script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8301f'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230f1b2d'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EMI%3C/text%3E%3Crect x='14' y='50' width='36' height='4' fill='%23c8301f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+    } catch (e) {}
+  </script>
 </head>
 <body>
-  <main>
-    <header class="intro">
-      <!-- Profile photo: put a square photo at docs/images/profile.jpg, then remove these comment markers.
-      <img class="avatar" src="images/profile.jpg" alt="Muhammad Iftikhar" width="128" height="128">
-      -->
-      <h1>Muhammad <strong>Iftikhar</strong></h1>
-      <p class="role">Graduate Researcher · Federated Split Learning &amp; Distributed AI</p>
-      <p class="affil">
-        <a href="https://sites.google.com/view/minseokchoi">Wireless Intelligent Networks (WIN) Lab</a>,
-        Kyung Hee University, South Korea
-      </p>
-      <nav class="links" aria-label="Contact and profiles">
-        <a href="Muhammad_Iftikhar_CV.pdf">CV (PDF)</a>
-        <a href="mailto:m.iftikhar@khu.ac.kr">Email</a>
-        <a href="https://github.com/iffishells">GitHub</a>
-        <a href="https://www.linkedin.com/in/iffishells/">LinkedIn</a>
-        <!-- Add once your Scholar profile exists:
-        <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a> -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">Muhammad Iftikhar</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#contact">Contact</a>
+        <a class="nav-cv" href="Muhammad_Iftikhar_CV.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV (PDF)</a>
       </nav>
-    </header>
+      <div class="header-actions">
+        <a class="cv-link" href="Muhammad_Iftikhar_CV.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV</a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="site-nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
 
-    <section aria-labelledby="about">
-      <h2 id="about">About</h2>
-      <p>
-        I am an M.S. student in Electronic Engineering at Kyung Hee University, advised by
-        <a href="https://sites.google.com/view/minseokchoi">Prof. Minseok Choi</a> in the
-        Wireless Intelligent Networks Lab. My research is on <em>federated split learning</em>
-        and <em>distributed learning</em>: how to split, schedule and aggregate model training
-        across edge clients, servers and LEO satellites when bandwidth is limited, data is
-        non-IID and connectivity is intermittent.
-      </p>
-      <p>
-        Before starting graduate school I spent three years in industry as a machine learning
-        engineer, building and deploying models for multimodal AI, on-device inference and
-        time-series forecasting.
-      </p>
-      <p class="callout">I am currently applying for PhD positions in federated and distributed learning.</p>
+  <!-- Floating profile links (wide screens only) -->
+  <nav class="social-rail" aria-label="Profiles">
+    <a href="https://www.linkedin.com/in/iffishells/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+    <a href="https://github.com/iffishells" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+    <!-- Add once your Scholar profile exists:
+    <a href="https://scholar.google.com/citations?user=YOUR_ID" aria-label="Google Scholar" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a> -->
+    <a href="mailto:iffishells@gmail.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+    <a href="Muhammad_Iftikhar_CV.pdf" aria-label="CV (PDF)" title="CV (PDF)"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></a>
+  </nav>
+
+  <main id="main" class="wrap">
+
+    <!-- ===================== HOME ===================== -->
+    <section class="page" id="home" data-title="Muhammad Iftikhar · Federated Split Learning &amp; Distributed AI">
+      <div class="profile">
+        <aside class="profile-side">
+          <!-- Profile photo: docs/images/profile.jpg, shown square. For a sharper image,
+               replace it with a larger square photo (600 x 600 px or more) under the same name. -->
+          <img class="portrait portrait-photo" src="images/profile.jpg" alt="Muhammad Iftikhar" width="200" height="200">
+          <div class="facts">
+            <dl class="stats">
+              <div><dt>Publication</dt><dd>1</dd></div>
+              <div><dt>Years in industry ML</dt><dd>3</dd></div>
+              <div><dt>M.S. GPA</dt><dd>4.3<small>/4.5</small></dd></div>
+            </dl>
+            <p class="facts-links">
+              <a href="https://github.com/iffishells">GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/iffishells/">LinkedIn <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              <!-- <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a> -->
+            </p>
+          </div>
+        </aside>
+
+        <div class="profile-main" id="about">
+          <h1 class="display" tabindex="-1">Muhammad Iftikhar</h1>
+          <p class="role">Graduate Researcher · Federated Split Learning &amp; Distributed AI</p>
+          <p class="affil">
+            <a href="https://sites.google.com/view/minseokchoi">Wireless Intelligent Networks (WIN) Lab</a>,
+            Kyung Hee University, South Korea
+          </p>
+          <p>
+            I am an M.S. student in Electronic Engineering at Kyung Hee University on a fully
+            funded scholarship, advised by
+            <a href="https://sites.google.com/view/minseokchoi">Prof. Minseok Choi</a> in the
+            Wireless Intelligent Networks Lab. My research is on <em>federated split learning</em>
+            and <em>distributed learning</em>: how to split, schedule and aggregate model training
+            across edge clients, servers and LEO satellites when bandwidth is limited, data is
+            non-IID and connectivity is intermittent.
+          </p>
+          <p>
+            I earned my B.S. in Computer Science from FAST-NUCES Peshawar as a gold medalist, and
+            received a Certificate of Distinction for 3rd position in the Fall 2021 semester.
+            Before starting graduate school I spent three years in industry as a machine learning
+            engineer, building and deploying models for multimodal AI, on-device inference and
+            time-series forecasting.
+          </p>
+          <p class="callout"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> I am currently applying for PhD positions in federated and distributed learning.</p>
+          <p class="actions">
+            <a class="btn btn-solid" href="Muhammad_Iftikhar_CV.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download CV</a>
+            <a class="btn" href="mailto:iffishells@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+          </p>
+        </div>
+      </div>
+
+      <section class="block" id="research" aria-labelledby="research-h">
+        <h2 class="block-title" id="research-h">Research Interests</h2>
+        <ul class="interests">
+          <li>
+            <span class="tile"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
+            <div><h3>Federated split learning</h3><p>Splitting model training between resource-limited edge clients and a server, so clients learn together with less on-device compute.</p></div>
+          </li>
+          <li>
+            <span class="tile"><i class="fa-solid fa-satellite" aria-hidden="true"></i></span>
+            <div><h3>Learning over satellite networks</h3><p>Scheduling and aggregating training across LEO constellations with intermittent links to the ground.</p></div>
+          </li>
+          <li>
+            <span class="tile"><i class="fa-solid fa-compress" aria-hidden="true"></i></span>
+            <div><h3>Communication-efficient learning</h3><p>Gradient compression and knowledge distillation to cut uplink and downlink cost.</p></div>
+          </li>
+          <li>
+            <span class="tile"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span>
+            <div><h3>Distributed inference at the edge</h3><p>Deciding what runs on the device and what is offloaded to the server.</p></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block" id="highlights" aria-labelledby="highlights-h">
+        <h2 class="block-title" id="highlights-h">Highlights</h2>
+        <div class="highlights">
+          <article class="hl">
+            <div class="hl-thumb" style="--art-x: 34%"><span><i class="fa-solid fa-satellite" aria-hidden="true"></i></span></div>
+            <div class="hl-body">
+              <p class="hl-meta"><span class="kind"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</span><time datetime="2026-11">2026/11</time></p>
+              <h3>Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations</h3>
+              <p>First-author paper at the KICS Fall Conference 2026.</p>
+              <a class="more" href="#publications">View publication</a>
+            </div>
+          </article>
+          <article class="hl">
+            <div class="hl-thumb hl-thumb-light">
+              <span><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+              <svg class="mini-split" viewBox="0 0 170 104" aria-hidden="true">
+                <rect x="2" y="2" width="44" height="34"/><text x="24" y="25">φ</text>
+                <rect x="64" y="2" width="44" height="34"/><text x="86" y="25">κ</text>
+                <line class="flow" x1="46" y1="19" x2="64" y2="19"/>
+                <rect class="srv" x="64" y="66" width="104" height="34"/><text class="srv-t" x="116" y="89">θ server</text>
+                <path class="off" d="M24 36 V83 H62"/>
+              </svg>
+            </div>
+            <div class="hl-body">
+              <p class="hl-meta"><span class="kind"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</span><time datetime="2025-10">2025/10</time></p>
+              <h3>SplitGP re-implemented in PyTorch</h3>
+              <p>Federated split learning with joint personalization and generalization (IEEE TMC 2024), with full parameter sweeps.</p>
+              <a class="more" href="#projects">View project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="news" aria-labelledby="news-h">
+        <h2 class="block-title" id="news-h">News</h2>
+        <ul class="news">
+          <li>
+            <time datetime="2026-11">2026/11</time>
+            <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+            <p><strong>Publication:</strong> Paper on asynchronous orbit-level federated learning for LEO satellite constellations published at the KICS Fall Conference 2026.</p>
+          </li>
+          <li>
+            <time datetime="2025-10">2025/10</time>
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <p><strong>Code release:</strong> <a href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge">PyTorch re-implementation of SplitGP</a>, a federated split learning method (IEEE TMC 2024).</p>
+          </li>
+          <li>
+            <time datetime="2025-09">2025/09</time>
+            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+            <p><strong>Joined:</strong> the WIN Lab at Kyung Hee University as an M.S. student on a fully funded scholarship.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- JOURNEY: photos of the lab, conferences and events, newest first.
+           1. Put each photo in docs/images/ (JPG, about 1600 px wide, under 500 KB).
+           2. Copy one <figure> block per photo and fill in the file name, alt text and caption.
+           3. Remove the comment markers around the <section> to show it on the home page.
+      <section class="block" id="journey" aria-labelledby="journey-h">
+        <h2 class="block-title" id="journey-h">Journey</h2>
+        <div class="gallery">
+
+          <figure>
+            <a href="images/2026-11-kics-fall.jpg"><img src="images/2026-11-kics-fall.jpg" alt="Presenting at the KICS Fall Conference" loading="lazy"></a>
+            <figcaption><strong>KICS Fall Conference 2026</strong><span>Nov 2026 · South Korea</span></figcaption>
+          </figure>
+
+          <figure>
+            <a href="images/2025-09-win-lab.jpg"><img src="images/2025-09-win-lab.jpg" alt="WIN Lab members at Kyung Hee University" loading="lazy"></a>
+            <figcaption><strong>Joining the WIN Lab</strong><span>Sep 2025 · Kyung Hee University</span></figcaption>
+          </figure>
+
+        </div>
+      </section>
+      -->
     </section>
 
-    <section aria-labelledby="news">
-      <h2 id="news">News</h2>
-      <ul class="news">
-        <li><time datetime="2026-11">Nov 2026</time><span>Paper on asynchronous orbit-level federated learning for LEO satellite constellations published at the KICS Fall Conference 2026.</span></li>
-        <li><time datetime="2025-10">Oct 2025</time><span>Released a <a href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge">PyTorch re-implementation of SplitGP</a>, a federated split learning method (IEEE TMC 2024).</span></li>
-        <li><time datetime="2025-09">Sep 2025</time><span>Joined the WIN Lab at Kyung Hee University as an M.S. student.</span></li>
-      </ul>
-    </section>
+    <!-- ===================== PUBLICATIONS ===================== -->
+    <section class="page" id="publications" data-title="Publications · Muhammad Iftikhar">
+      <header class="page-hero" style="--art-x: 12%">
+        <h1 tabindex="-1">Publications</h1>
+        <p>Papers by type, newest first</p>
+      </header>
 
-    <section aria-labelledby="research">
-      <h2 id="research">Research Interests</h2>
-      <ul class="tags">
-        <li>Federated split learning</li>
-        <li>Distributed learning over wireless &amp; satellite networks</li>
-        <li>Communication-efficient learning</li>
-        <li>Knowledge distillation</li>
-        <li>Distributed inference at the edge</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="pubs">
-      <h2 id="pubs">Publications</h2>
       <!-- As papers come, add groups above this one in this order, numbered J1, C1, P1...:
            Journal Papers · International Conference Papers · Under Review / Preprints -->
-      <p class="pubtype">Domestic Conference Papers</p>
-      <ol class="pubs">
-        <li>
-          <span class="pid">[D1]</span>
-          <div>
-          <p class="title">Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations</p>
-          <p class="authors"><strong>M. Iftikhar</strong> and M. Choi</p>
-          <p class="venue"><em>Proc. KICS Fall Conference</em>, South Korea, Nov. 2026</p>
-          <!-- Add once you have them: <a href="papers/kics2026.pdf">PDF</a> · <a href="...">Code</a> · <a href="...">Slides</a> -->
-          <details class="bib">
-            <summary>BibTeX</summary>
+      <section class="block" aria-labelledby="pubs-domestic">
+        <h2 class="block-title" id="pubs-domestic">Domestic Conferences <span class="count">1</span></h2>
+        <ol class="pubs">
+          <li class="pub">
+            <span class="pid">D1</span>
+            <div>
+              <h3 class="pub-title">Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations</h3>
+              <p class="pub-authors"><span class="me">Muhammad Iftikhar</span>, Minseok Choi</p>
+              <p class="pub-venue"><em>Proc. KICS Fall Conference</em>, South Korea, Nov. 2026</p>
+              <div class="badges">
+                <span class="badge badge-strong">KICS 2026</span>
+                <span class="badge">First author</span>
+                <!-- Add once you have them:
+                <a class="badge badge-link" href="papers/kics2026.pdf">PDF</a>
+                <a class="badge badge-link" href="...">Code</a>
+                <a class="badge badge-link" href="...">Slides</a> -->
+              </div>
+              <details class="bib">
+                <summary>BibTeX</summary>
+                <div class="bib-box">
+                  <button class="copy-btn" type="button" aria-label="Copy BibTeX"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button>
 <pre>@inproceedings{iftikhar2026async,
   title     = {Asynchronous Orbit-Level Federated Learning
                in {LEO} Satellite Constellations},
@@ -121,119 +280,480 @@
   month     = nov,
   year      = {2026}
 }</pre>
-          </details>
+                </div>
+              </details>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="page" id="projects" data-title="Projects · Muhammad Iftikhar">
+      <header class="page-hero" style="--art-x: 30%">
+        <h1 tabindex="-1">Projects</h1>
+        <p>Research code and ongoing work</p>
+      </header>
+
+      <div class="projects">
+        <article class="project">
+          <div class="project-media project-media-art" style="--art-x: 62%">
+            <span class="media-label"><i class="fa-solid fa-satellite" aria-hidden="true"></i> LEO constellation</span>
           </div>
-        </li>
-      </ol>
-    </section>
+          <div class="project-body">
+            <p class="project-meta"><span>WIN Lab · 2026</span><span class="status status-live">Ongoing</span></p>
+            <h2>Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations</h2>
+            <p class="project-role">M.S. research · Wireless Intelligent Networks Lab</p>
+            <p>
+              Federated learning across a LEO satellite constellation, where satellites reach the ground
+              only in short, intermittent windows. The work proposes an asynchronous, orbit-level
+              scheme for aggregating model updates, presented at the KICS Fall Conference 2026.
+            </p>
+            <ul class="chips">
+              <li>Federated learning</li><li>LEO satellites</li><li>Asynchronous aggregation</li><li>PyTorch</li>
+            </ul>
+            <a class="more" href="#publications">View publication</a>
+          </div>
+        </article>
 
-    <section aria-labelledby="projects">
-      <h2 id="projects">Research Projects</h2>
-      <div class="entry">
-        <div class="head"><h3>Federated Split Learning with Joint Personalization–Generalization</h3><span class="when">Sep – Oct 2025</span></div>
-        <figure class="diagram">
-          <svg viewBox="0 0 456 252" role="img" aria-labelledby="sgp-t sgp-d">
-            <title id="sgp-t">SplitGP inference</title>
-            <desc id="sgp-d">Each client runs a feature extractor phi and an auxiliary classifier kappa on-device and answers locally. Only uncertain samples are offloaded, as features, to the shared server model theta.</desc>
-            <defs>
-              <marker id="sgp-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
-              <marker id="sgp-ah-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah-a" d="M0,0 L10,5 L0,10 z"/></marker>
-            </defs>
-            <rect class="region" x="8" y="20" width="440" height="120" rx="12"/>
-            <text class="rlabel" x="24" y="44">CLIENT k · ON-DEVICE · PERSONALIZED</text>
-            <text class="rnote" x="432" y="44">× K clients</text>
-            <g class="node"><rect x="24" y="64" width="76" height="52" rx="8"/><text x="62" y="94">input x</text></g>
-            <g class="node"><rect x="130" y="64" width="90" height="52" rx="8"/><text class="sym" x="175" y="87">φ</text><text class="sub" x="175" y="106">feature extractor</text></g>
-            <g class="node"><rect x="250" y="64" width="90" height="52" rx="8"/><text class="sym" x="295" y="87">κ</text><text class="sub" x="295" y="106">aux. classifier</text></g>
-            <g class="out"><rect x="370" y="64" width="64" height="52" rx="8"/><text x="402" y="94">local ŷ</text></g>
-            <line class="flow" x1="100" y1="90" x2="128" y2="90" marker-end="url(#sgp-ah)"/>
-            <line class="flow" x1="220" y1="90" x2="248" y2="90" marker-end="url(#sgp-ah)"/>
-            <line class="flow" x1="340" y1="90" x2="368" y2="90" marker-end="url(#sgp-ah)"/>
-            <rect class="region" x="236" y="150" width="212" height="94" rx="12"/>
-            <text class="rlabel" x="252" y="172">EDGE SERVER · GENERALIZED</text>
-            <g class="node"><rect x="252" y="184" width="90" height="52" rx="8"/><text class="sym" x="297" y="207">θ</text><text class="sub" x="297" y="226">shared layers</text></g>
-            <g class="out"><rect x="366" y="184" width="64" height="52" rx="8"/><text x="398" y="214">global ŷ</text></g>
-            <line class="flow" x1="342" y1="210" x2="364" y2="210" marker-end="url(#sgp-ah)"/>
-            <path class="offload" d="M175,116 V210 H250" marker-end="url(#sgp-ah-a)"/>
-            <text class="olabel" x="165" y="160">only if uncertain</text>
-            <text class="olabel" x="165" y="176">(entropy &gt; Eth):</text>
-            <text class="olabel" x="165" y="192">send h = φ(x)</text>
-          </svg>
-          <figcaption>Inference in SplitGP: most queries are answered on-device; uncertain samples are offloaded to the server.</figcaption>
-        </figure>
-        <p>
-          PyTorch re-implementation of SplitGP
-          (<a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a>):
-          clients train a feature extractor with an auxiliary classifier for personalization, the server
-          trains the remaining layers for generalization, and at inference clients offload low-confidence
-          samples to the server by an entropy threshold. Includes sweeps over the personalization weight λ,
-          the loss weight γ and the entropy threshold on non-IID MNIST, Fashion-MNIST and CIFAR-10.
-        </p>
-        <p class="proj-links"><a href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge">Code</a></p>
-      </div>
-    </section>
-
-    <section aria-labelledby="edu">
-      <h2 id="edu">Education</h2>
-      <div class="entry">
-        <div class="head"><h3>Kyung Hee University</h3><span class="when">Sep 2025 – present</span></div>
-        <p>M.S. in Electronic Engineering · Advisor: Prof. Minseok Choi</p>
-      </div>
-      <div class="entry">
-        <div class="head"><h3>National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad</h3><span class="when">2018 – 2022</span></div>
-        <p>B.S. in Computer Science · Final-year project on Pashto text-to-speech</p>
-      </div>
-    </section>
-
-    <section aria-labelledby="exp">
-      <h2 id="exp">Experience</h2>
-      <div class="entry">
-        <div class="head"><h3>Graduate Research Assistant · WIN Lab, Kyung Hee University</h3><span class="when">Sep 2025 – present</span></div>
-        <p>Federated split learning, communication-efficient distributed training, and learning over LEO satellite constellations.</p>
-      </div>
-      <div class="entry">
-        <div class="head"><h3>Senior Python AI R&amp;D Engineer · Noctal (USA, remote)</h3><span class="when">Dec 2024 – Oct 2025</span></div>
-        <p>Team lead on AI infrastructure: auto-scaling AI microservices and distributed model deployment on GKE with L4 GPUs; multimodal multitask learning and RAG across audio, video and text.</p>
-      </div>
-      <div class="entry">
-        <div class="head"><h3>AI Consultant · JanBark Technologies (remote)</h3><span class="when">Nov 2023 – Feb 2025</span></div>
-        <p>Model quantization for on-device LLMs; mobile AI features including diffusion-based image generation.</p>
-      </div>
-      <div class="entry">
-        <div class="head"><h3>Machine Learning Engineer · RevolveAI, Islamabad</h3><span class="when">Dec 2023 – Jan 2025</span></div>
-        <p>CNN-based leak detection on Raspberry Pi edge devices with TensorFlow Lite; LLM-based retrieval-augmented chatbot.</p>
-      </div>
-      <div class="entry">
-        <div class="head"><h3>Junior AI Engineer · DeepChain, Islamabad</h3><span class="when">Oct 2022 – Nov 2023</span></div>
-        <p>Time-series forecasting for manufacturing supply chains; anomaly detection from accelerometer data.</p>
+        <article class="project">
+          <figure class="project-media diagram">
+            <svg viewBox="0 0 456 252" role="img" aria-labelledby="sgp-t sgp-d">
+              <title id="sgp-t">SplitGP inference</title>
+              <desc id="sgp-d">Each client runs a feature extractor phi and an auxiliary classifier kappa on-device and answers locally. Only uncertain samples are offloaded, as features, to the shared server model theta.</desc>
+              <defs>
+                <marker id="sgp-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+                <marker id="sgp-ah-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah-a" d="M0,0 L10,5 L0,10 z"/></marker>
+              </defs>
+              <rect class="region" x="8" y="20" width="440" height="120" rx="4"/>
+              <text class="rlabel" x="24" y="44">CLIENT k · ON-DEVICE · PERSONALIZED</text>
+              <text class="rnote" x="432" y="44">× K clients</text>
+              <g class="node"><rect x="24" y="64" width="76" height="52" rx="3"/><text x="62" y="94">input x</text></g>
+              <g class="node"><rect x="130" y="64" width="90" height="52" rx="3"/><text class="sym" x="175" y="87">φ</text><text class="sub" x="175" y="106">feature extractor</text></g>
+              <g class="node"><rect x="250" y="64" width="90" height="52" rx="3"/><text class="sym" x="295" y="87">κ</text><text class="sub" x="295" y="106">aux. classifier</text></g>
+              <g class="out"><rect x="370" y="64" width="64" height="52" rx="3"/><text x="402" y="94">local ŷ</text></g>
+              <line class="flow" x1="100" y1="90" x2="128" y2="90" marker-end="url(#sgp-ah)"/>
+              <line class="flow" x1="220" y1="90" x2="248" y2="90" marker-end="url(#sgp-ah)"/>
+              <line class="flow" x1="340" y1="90" x2="368" y2="90" marker-end="url(#sgp-ah)"/>
+              <rect class="region" x="236" y="150" width="212" height="94" rx="4"/>
+              <text class="rlabel" x="252" y="172">EDGE SERVER · GENERALIZED</text>
+              <g class="node"><rect x="252" y="184" width="90" height="52" rx="3"/><text class="sym" x="297" y="207">θ</text><text class="sub" x="297" y="226">shared layers</text></g>
+              <g class="out"><rect x="366" y="184" width="64" height="52" rx="3"/><text x="398" y="214">global ŷ</text></g>
+              <line class="flow" x1="342" y1="210" x2="364" y2="210" marker-end="url(#sgp-ah)"/>
+              <path class="offload" d="M175,116 V210 H250" marker-end="url(#sgp-ah-a)"/>
+              <text class="olabel" x="165" y="160">only if uncertain</text>
+              <text class="olabel" x="165" y="176">(entropy &gt; Eth):</text>
+              <text class="olabel" x="165" y="192">send h = φ(x)</text>
+            </svg>
+            <figcaption>Inference in SplitGP: most queries are answered on-device; uncertain samples are offloaded to the server.</figcaption>
+          </figure>
+          <div class="project-body">
+            <p class="project-meta"><span>Sep – Oct 2025</span><span class="status">Completed</span></p>
+            <h2>Federated Split Learning with Joint Personalization–Generalization</h2>
+            <p class="project-role">PyTorch re-implementation of SplitGP · <a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a></p>
+            <p>
+              Clients train a feature extractor with an auxiliary classifier for personalization; the
+              server trains the remaining layers for generalization. At inference, clients offload
+              low-confidence samples to the server by an entropy threshold. Includes sweeps over the
+              personalization weight λ, the loss weight γ and the entropy threshold on non-IID MNIST,
+              Fashion-MNIST and CIFAR-10 (VGG-11).
+            </p>
+            <ul class="chips">
+              <li>Federated split learning</li><li>Non-IID data</li><li>PyTorch</li><li>VGG-11</li><li>CIFAR-10</li>
+            </ul>
+            <a class="more" href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- JOURNEY: photos of the lab, conferences and events, newest first.
-         1. Put each photo in docs/images/ (JPG, about 1600 px wide, under 500 KB).
-         2. Copy one <figure> block per photo and fill in the file name, alt text and caption.
-         3. Remove the comment markers around the <section> to show it on the site.
-    <section aria-labelledby="journey">
-      <h2 id="journey">Journey</h2>
-      <div class="gallery">
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="page" id="education" data-title="Education · Muhammad Iftikhar">
+      <header class="page-hero" style="--art-x: 50%">
+        <h1 tabindex="-1">Education</h1>
+        <p>Degrees and advisors</p>
+      </header>
 
-        <figure>
-          <a href="images/2026-11-kics-fall.jpg"><img src="images/2026-11-kics-fall.jpg" alt="Presenting at the KICS Fall Conference" loading="lazy"></a>
-          <figcaption><strong>KICS Fall Conference 2026</strong><span>Nov 2026 · South Korea</span></figcaption>
-        </figure>
+      <!-- Logos: to use a real logo, replace the <span class="org-logo">…</span> with
+           <img class="org-logo" src="images/khu-logo.png" alt=""> -->
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">KHU</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>Kyung Hee University</h2>
+            <p>South Korea</p>
+          </header>
+          <div class="role-row">
+            <p class="when">Sep 2025 – present</p>
+            <div>
+              <h3>M.S. in Electronic Engineering <span class="medal"><i class="fa-solid fa-award" aria-hidden="true"></i> Full scholarship</span></h3>
+              <dl class="kv">
+                <dt>Scholarship</dt><dd>Fully funded scholarship for the M.S. program</dd>
+                <dt>Advisor</dt><dd><a href="https://sites.google.com/view/minseokchoi">Prof. Minseok Choi</a></dd>
+                <dt>Lab</dt><dd>Wireless Intelligent Networks (WIN) Lab</dd>
+                <dt>Research</dt><dd>Federated split learning and distributed learning</dd>
+                <dt>GPA</dt><dd>4.3 / 4.5</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </article>
 
-        <figure>
-          <a href="images/2025-09-win-lab.jpg"><img src="images/2025-09-win-lab.jpg" alt="WIN Lab members at Kyung Hee University" loading="lazy"></a>
-          <figcaption><strong>Joining the WIN Lab</strong><span>Sep 2025 · Kyung Hee University</span></figcaption>
-        </figure>
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">FAST</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>National University of Computer and Emerging Sciences (FAST-NUCES)</h2>
+            <p>Peshawar Campus, Pakistan</p>
+          </header>
+          <div class="role-row">
+            <p class="when">2018 – 2022</p>
+            <div>
+              <h3>B.S. in Computer Science <span class="medal"><i class="fa-solid fa-medal" aria-hidden="true"></i> Gold Medalist</span></h3>
+              <dl class="kv">
+                <dt>Honors</dt><dd>Gold medalist; Certificate of Distinction for 3rd position in the Fall 2021 semester</dd>
+                <dt>Final-year project</dt><dd>Text-to-speech synthesis for the Pashto language</dd>
+                <dt>CGPA</dt><dd>3.13 / 4.0</dd>
+                <dt>Final-year GPA</dt><dd>3.70 / 4.0 (Fall 2021 and Spring 2022)</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
 
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="page" id="experience" data-title="Experience · Muhammad Iftikhar">
+      <header class="page-hero" style="--art-x: 70%">
+        <h1 tabindex="-1">Experience</h1>
+        <p>Research, teaching and industry</p>
+      </header>
+
+      <h2 class="group-title">Research</h2>
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">KHU</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>Kyung Hee University</h2>
+            <p>Wireless Intelligent Networks Lab · South Korea</p>
+          </header>
+          <div class="role-row">
+            <p class="when">Sep 2025 – present</p>
+            <div>
+              <h3>Graduate Research Assistant</h3>
+              <p class="org-link"><a href="https://sites.google.com/view/minseokchoi">WIN Lab</a></p>
+              <ul class="bullets">
+                <li>Research on federated split learning: splitting models between resource-limited edge clients and a server so that clients can train collaboratively with less on-device computation.</li>
+                <li>Proposed an asynchronous, orbit-level federated learning scheme for LEO satellite constellations (KICS Fall Conference 2026).</li>
+                <li>Designing communication-efficient distributed training, such as gradient compression and split learning with federated distillation, to reduce uplink and downlink cost.</li>
+                <li>Evaluating robustness to non-IID data, client dropout and device mobility with simulation frameworks built in PyTorch and TensorFlow Federated.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <h2 class="group-title">Teaching</h2>
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">FAST</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>FAST-NUCES</h2>
+            <p>Peshawar Campus, Pakistan</p>
+          </header>
+          <div class="role-row">
+            <p class="when">One semester</p>
+            <div>
+              <h3>Teaching Assistant</h3>
+              <dl class="kv">
+                <dt>Course</dt><dd>CS 301 Theory of Automata (undergraduate)</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <h2 class="group-title">Industry · 3 years</h2>
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">N</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>Noctal</h2>
+            <p>AI sound design for video · Los Angeles, USA · Remote</p>
+          </header>
+          <div class="role-row">
+            <p class="when">Dec 2024 – Oct 2025</p>
+            <div>
+              <h3>Senior Python AI R&amp;D Engineer</h3>
+              <p class="org-link"><a href="https://www.noctal.xyz/">noctal.xyz</a></p>
+              <p class="org-about">Noctal's platform uses AI to place sound effects in sync with the action in a video, for creators, editors and studios. The company raised a $1.8M seed round in 2025.</p>
+              <ul class="bullets">
+                <li>Team lead on AI infrastructure projects: built auto-scaling AI microservices and distributed model deployment on GKE Autopilot with L4 GPUs for high-throughput, low-latency inference.</li>
+                <li>Combined audio, video and text for multimodal multitask learning and retrieval-augmented generation (RAG); deployed Vision Transformer, Audio Spectrogram Transformer and Stable Diffusion models.</li>
+                <li>Applied generative modeling, including conditional flow matching and Stable Diffusion, and fine-tuned local LLMs for domain-specific tasks.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">JB</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>JanBark Technologies</h2>
+            <p>Islamabad, Pakistan · Remote</p>
+          </header>
+          <div class="role-row">
+            <p class="when">Nov 2023 – Feb 2025</p>
+            <div>
+              <h3>AI Consultant</h3>
+              <ul class="bullets">
+                <li>Researched model quantization for on-device LLMs, and replaced third-party AI APIs with in-house models to cut cloud costs.</li>
+                <li>Led AI features for mobile apps: face swapping, image enhancement, YOLO-based detection and diffusion-based text-to-image generation.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">R</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>RevolveAI</h2>
+            <p>Islamabad, Pakistan</p>
+          </header>
+          <div class="role-row">
+            <p class="when">Oct 2023 – Oct 2024</p>
+            <div>
+              <h3>Machine Learning Engineer</h3>
+              <ul class="bullets">
+                <li>Deployed CNN-based leak detection on Raspberry Pi edge devices with TensorFlow Lite (NolixAI).</li>
+                <li>Built an LLM-based retrieval-augmented chatbot with FastAPI, Pinecone and AWS (Oddson).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">DC</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>DeepChain</h2>
+            <p>Islamabad, Pakistan</p>
+          </header>
+          <div class="role-row">
+            <p class="when">Oct 2022 – Nov 2023</p>
+            <div>
+              <h3>AI Research Engineer</h3>
+              <ul class="bullets">
+                <li>Built end-to-end time-series forecasting pipelines for manufacturing supply chains with ARIMA, XGBoost, DeepAR, TCN, LSTM, Temporal Fusion Transformer and Informer models.</li>
+                <li>Collected and analysed accelerometer data for anomaly detection in Industry 4.0 equipment monitoring.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <!-- Each skill's level is set twice: the word (Basic / Intermediate / Advanced / Expert)
+         and data-level="1" to "4" on its meter, which fills that many boxes. Keep them in step. -->
+    <section class="page" id="skills" data-title="Skills · Muhammad Iftikhar">
+      <header class="page-hero" style="--art-x: 88%">
+        <h1 tabindex="-1">Skills</h1>
+        <p>Tools and methods I use</p>
+      </header>
+      <p class="intro-line">Each skill is rated on four levels: Basic, Intermediate, Advanced and Expert.</p>
+
+      <div class="skills-grid">
+        <section class="skill-cat" aria-labelledby="sk-research">
+          <h2 id="sk-research"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research Areas</h2>
+          <ul class="skills">
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">Federated &amp; split learning</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Client–server model splitting, non-IID data and client dropout</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-compress" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">Communication-efficient learning</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Gradient compression and federated distillation</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">Edge &amp; on-device AI</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Quantization and on-device inference with TensorFlow Lite, ONNX Runtime and TensorRT</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">LLMs &amp; RAG</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Retrieval-augmented chatbots and fine-tuned local LLMs</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">Generative models</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Stable Diffusion and conditional flow matching</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">Time-series forecasting</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">ARIMA, XGBoost, DeepAR, TCN, Temporal Fusion Transformer and Informer</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="skill-cat" aria-labelledby="sk-ml">
+          <h2 id="sk-ml"><i class="fa-solid fa-brain" aria-hidden="true"></i> ML Frameworks</h2>
+          <ul class="skills">
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">PyTorch</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Federated split learning simulations and the SplitGP re-implementation</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">TensorFlow</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Production models and TensorFlow Lite deployment on edge devices</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">TensorFlow Federated</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Federated learning simulation under non-IID data and client dropout</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico skill-emoji" aria-hidden="true">🤗</span>
+              <div class="skill-top"><span class="skill-name">Hugging Face</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Transformers, diffusion models and LLM fine-tuning</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="skill-cat" aria-labelledby="sk-prog">
+          <h2 id="sk-prog"><i class="fa-solid fa-code" aria-hidden="true"></i> Programming</h2>
+          <ul class="skills">
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">Python</span><span class="skill-level">Expert <span class="meter" data-level="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Research code, ML pipelines and backend services</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">FastAPI</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Model-serving APIs and RAG backends</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">SQL</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Data extraction for forecasting and analytics pipelines</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">Git</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Version control for research code and team projects</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="skill-cat" aria-labelledby="sk-cloud">
+          <h2 id="sk-cloud"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Distributed Systems &amp; Cloud</h2>
+          <ul class="skills">
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">Docker</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Containerised training and inference services</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">Kubernetes</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Auto-scaling GPU inference on GKE Autopilot</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/googlecloud/googlecloud-original.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">Google Cloud</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Vertex AI and GKE with L4 GPUs</p>
+            </li>
+            <li class="skill">
+              <img class="skill-ico skill-ico-wide" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" width="22" height="22" loading="lazy">
+              <div class="skill-top"><span class="skill-name">AWS</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Cloud inference services and RAG backends</p>
+            </li>
+            <li class="skill">
+              <span class="skill-ico"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">Ray</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <p class="skill-desc">Distributed Python workloads</p>
+            </li>
+          </ul>
+        </section>
       </div>
     </section>
-    -->
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="page" id="contact" data-title="Contact · Muhammad Iftikhar">
+      <header class="page-hero" style="--art-x: 96%">
+        <h1 tabindex="-1">Contact</h1>
+        <p>Get in touch</p>
+      </header>
+
+      <div class="contact">
+        <div>
+          <p class="contact-lede">Email is the best way to reach me. I am happy to talk about federated and split learning, distributed training, or PhD opportunities.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="tile"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+              <div><span class="label">Email</span><a href="mailto:iffishells@gmail.com">iffishells@gmail.com</a></div>
+            </li>
+            <li>
+              <span class="tile"><i class="fa-solid fa-at" aria-hidden="true"></i></span>
+              <div><span class="label">University email</span><a href="mailto:m.iftikhar@khu.ac.kr">m.iftikhar@khu.ac.kr</a></div>
+            </li>
+            <li>
+              <span class="tile"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
+              <div><span class="label">Lab</span><a href="https://sites.google.com/view/minseokchoi">Wireless Intelligent Networks Lab, Kyung Hee University</a></div>
+            </li>
+            <li>
+              <span class="tile"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+              <div><span class="label">Location</span><span>Seoul, South Korea</span></div>
+            </li>
+            <li>
+              <span class="tile"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+              <div><span class="label">GitHub</span><a href="https://github.com/iffishells">github.com/iffishells</a></div>
+            </li>
+            <li>
+              <span class="tile"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+              <div><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/iffishells/">linkedin.com/in/iffishells</a></div>
+            </li>
+          </ul>
+        </div>
+        <aside class="cta">
+          <p class="cta-kicker">Open to opportunities</p>
+          <h2>PhD positions in federated &amp; distributed learning</h2>
+          <p>I am currently applying. My CV covers my research, publications and industry experience.</p>
+          <p class="actions">
+            <a class="btn btn-light" href="mailto:iffishells@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+            <a class="btn btn-ghost" href="Muhammad_Iftikhar_CV.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download CV</a>
+          </p>
+        </aside>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>Last updated December 2026</p>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Muhammad Iftikhar · Last updated December 2026</p>
+      <nav aria-label="Footer">
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/iffishells/iffishells">Site source</a>
+      </nav>
+    </div>
   </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+
+  <script src="script.js"></script>
 </body>
 </html>

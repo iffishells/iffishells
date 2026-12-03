@@ -40,14 +40,16 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 # 🎓 **Education**
 
 - **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · 🏆 Fully funded scholarship · WIN Lab, advisor Prof. Minseok Choi
-- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Peshawar (2018 – 2022) · 🏅 Certificate of Distinction (3rd position, Fall 2021) · Teaching Assistant, Theory of Automata · Final-year project: text-to-speech synthesis for Pashto
+- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Peshawar (2018 – 2022) · 🥇 Gold Medalist · Certificate of Distinction (3rd position, Fall 2021) · Teaching Assistant, Theory of Automata · Final-year project: text-to-speech synthesis for Pashto
 
 ---
 
 # 🚀 **Industry Experience**
 
 ## 🤖 **Senior Python AI R&D Engineer — Noctal (Dec 2024 – Oct 2025)**
-**USA (Remote) | Multimodal AI Systems, Backend, MLOps**
+**Los Angeles, USA (Remote) | AI Sound Design for Video, Multimodal AI, MLOps**
+
+[Noctal](https://www.noctal.xyz/) builds an AI sound-design platform that places sound effects in sync with the action in a video ($1.8M seed round, 2025).
 
 Team lead on AI infrastructure projects: auto-scaling AI microservices and distributed model deployment on GKE Autopilot with L4 GPUs; multimodal AI pipelines across **audio, vision, and text**.
 

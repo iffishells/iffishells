@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <!-- Change ?v= on style.css and script.js whenever either file changes, so browsers
        fetch the new copy instead of pairing this page with an old cached one. -->
-  <link rel="stylesheet" href="style.css?v=20261203">
+  <link rel="stylesheet" href="style.css?v=20261206">
   <script>
     document.documentElement.classList.add('js');
     try {
@@ -102,7 +102,7 @@
           <div class="facts">
             <dl class="stats">
               <div><dt>Publication</dt><dd>1</dd></div>
-              <div><dt>Years in industry ML</dt><dd>3</dd></div>
+              <div><dt>Years in industry</dt><dd>3</dd></div>
               <div><dt>M.S. GPA</dt><dd>4.3<small>/4.5</small></dd></div>
             </dl>
             <p class="facts-links">
@@ -130,8 +130,9 @@
             non-IID and connectivity is intermittent.
           </p>
           <p>
-            I earned my B.S. in Computer Science from FAST-NUCES Peshawar as a gold medalist, and
-            received a Certificate of Distinction for 3rd position in the Fall 2021 semester.
+            I earned my B.S. in Computer Science from FAST-NUCES Peshawar, where I received a gold
+            medal for semester GPA and a Certificate of Distinction for 3rd position in the Fall 2021
+            semester.
             Before starting graduate school I spent three years in industry as a machine learning
             engineer, building and deploying models for multimodal AI, on-device inference and
             time-series forecasting.
@@ -320,7 +321,7 @@
 
         <article class="project">
           <figure class="project-media diagram">
-            <svg viewBox="0 0 456 252" role="img" aria-labelledby="sgp-t sgp-d">
+            <svg class="diagram-wide" viewBox="0 0 456 252" role="img" aria-labelledby="sgp-t sgp-d">
               <title id="sgp-t">SplitGP inference</title>
               <desc id="sgp-d">Each client runs a feature extractor phi and an auxiliary classifier kappa on-device and answers locally. Only uncertain samples are offloaded, as features, to the shared server model theta.</desc>
               <defs>
@@ -347,12 +348,41 @@
               <text class="olabel" x="165" y="176">(entropy &gt; Eth):</text>
               <text class="olabel" x="165" y="192">send h = φ(x)</text>
             </svg>
+            <!-- The same diagram stacked for phones; style.css swaps the two below 600 px. -->
+            <svg class="diagram-narrow" viewBox="0 0 300 352" role="img" aria-labelledby="sgp-nt sgp-nd">
+              <title id="sgp-nt">SplitGP inference</title>
+              <desc id="sgp-nd">Each client runs a feature extractor phi and an auxiliary classifier kappa on-device and answers locally. Only uncertain samples are offloaded, as features, to the shared server model theta.</desc>
+              <defs>
+                <marker id="sgp-nah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+                <marker id="sgp-nah-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah-a" d="M0,0 L10,5 L0,10 z"/></marker>
+              </defs>
+              <rect class="region" x="6" y="10" width="288" height="204" rx="4"/>
+              <text class="rlabel" x="18" y="30">CLIENT k · ON-DEVICE</text>
+              <text class="rlabel" x="18" y="44">PERSONALIZED</text>
+              <text class="rnote" x="282" y="30">× K clients</text>
+              <g class="node"><rect x="12" y="58" width="54" height="48" rx="3"/><text x="39" y="87">input x</text></g>
+              <g class="node"><rect x="80" y="58" width="104" height="48" rx="3"/><text class="sym" x="132" y="80">φ</text><text class="sub" x="132" y="98">feature extractor</text></g>
+              <g class="node"><rect x="198" y="58" width="90" height="48" rx="3"/><text class="sym" x="243" y="80">κ</text><text class="sub" x="243" y="98">aux. classifier</text></g>
+              <line class="flow" x1="66" y1="82" x2="78" y2="82" marker-end="url(#sgp-nah)"/>
+              <line class="flow" x1="184" y1="82" x2="196" y2="82" marker-end="url(#sgp-nah)"/>
+              <line class="flow" x1="243" y1="106" x2="243" y2="146" marker-end="url(#sgp-nah)"/>
+              <g class="out"><rect x="211" y="148" width="64" height="44" rx="3"/><text x="243" y="175">local ŷ</text></g>
+              <rect class="region" x="6" y="232" width="288" height="112" rx="4"/>
+              <text class="rlabel" x="18" y="252">EDGE SERVER · GENERALIZED</text>
+              <g class="node"><rect x="80" y="270" width="104" height="52" rx="3"/><text class="sym" x="132" y="293">θ</text><text class="sub" x="132" y="312">shared layers</text></g>
+              <g class="out"><rect x="198" y="270" width="78" height="52" rx="3"/><text x="237" y="300">global ŷ</text></g>
+              <line class="flow" x1="184" y1="296" x2="196" y2="296" marker-end="url(#sgp-nah)"/>
+              <path class="offload" d="M132,106 V268" marker-end="url(#sgp-nah-a)"/>
+              <text class="olabel" x="122" y="150">only if uncertain</text>
+              <text class="olabel" x="122" y="166">(entropy &gt; Eth):</text>
+              <text class="olabel" x="122" y="182">send h = φ(x)</text>
+            </svg>
             <figcaption>Inference in SplitGP: most queries are answered on-device; uncertain samples are offloaded to the server.</figcaption>
           </figure>
           <div class="project-body">
             <p class="project-meta"><span>Sep – Oct 2025</span><span class="status">Completed</span></p>
-            <h2>Federated Split Learning with Joint Personalization–Generalization</h2>
-            <p class="project-role">PyTorch re-implementation of SplitGP · <a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a></p>
+            <h2>SplitGP re-implemented in PyTorch</h2>
+            <p class="project-role">Re-implementation of <a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a>: federated split learning with joint personalization and generalization</p>
             <p>
               Clients train a feature extractor with an auxiliary classifier for personalization; the
               server trains the remaining layers for generalization. At inference, clients offload
@@ -411,9 +441,9 @@
           <div class="role-row">
             <p class="when">2018 – 2022</p>
             <div>
-              <h3>B.S. in Computer Science <span class="medal"><i class="fa-solid fa-medal" aria-hidden="true"></i> Gold Medalist</span></h3>
+              <h3>B.S. in Computer Science <span class="medal"><i class="fa-solid fa-medal" aria-hidden="true"></i> Gold medal (semester GPA)</span></h3>
               <dl class="kv">
-                <dt>Honors</dt><dd>Gold medalist; Certificate of Distinction for 3rd position in the Fall 2021 semester</dd>
+                <dt>Honors</dt><dd>Gold medal, awarded for semester GPA; Certificate of Distinction for 3rd position in the Fall 2021 semester</dd>
                 <dt>Final-year project</dt><dd>Text-to-speech synthesis for the Pashto language</dd>
                 <dt>CGPA</dt><dd>3.13 / 4.0</dd>
                 <dt>Final-year GPA</dt><dd>3.70 / 4.0 (Fall 2021 and Spring 2022)</dd>
@@ -464,7 +494,7 @@
             <p>Peshawar Campus, Pakistan</p>
           </header>
           <div class="role-row">
-            <p class="when">One semester</p>
+            <p class="when">Fall 2021</p>
             <div>
               <h3>Teaching Assistant</h3>
               <dl class="kv">
@@ -717,7 +747,7 @@
             </li>
             <li>
               <span class="tile"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
-              <div><span class="label">Location</span><span>Seoul, South Korea</span></div>
+              <div><span class="label">Location</span><span>South Korea</span></div>
             </li>
             <li>
               <span class="tile"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
@@ -756,6 +786,6 @@
 
   <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
-  <script src="script.js?v=20261203"></script>
+  <script src="script.js?v=20261206"></script>
 </body>
 </html>

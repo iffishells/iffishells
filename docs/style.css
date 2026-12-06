@@ -698,6 +698,12 @@ img { max-width: 100%; }
 .diagram .olabel { fill: var(--signal); font-size: 12px; font-weight: 600; text-anchor: end; }
 .diagram .ah { fill: var(--ink); }
 .diagram .ah-a { fill: var(--signal); }
+/* The stacked copy of the diagram is for phones only (see the 600 px block below) */
+.diagram .diagram-narrow { display: none; }
+.diagram-narrow text { font-size: 13.5px; }
+.diagram-narrow .rlabel { font-size: 11px; }
+.diagram-narrow .sub { font-size: 11px; }
+.diagram-narrow .sym { font-size: 19px; }
 .diagram figcaption { margin-top: 12px; color: var(--muted); font-size: 0.82rem; line-height: 1.5; }
 
 /* ==========================================================================
@@ -1030,6 +1036,9 @@ img { max-width: 100%; }
   .news i { display: none; }
   .hl { grid-template-columns: 1fr; }
   .project-body { padding: 22px 20px; }
+  .diagram { padding: 16px; }
+  .diagram .diagram-wide { display: none; }
+  .diagram .diagram-narrow { display: block; }
   .skill-top { flex-direction: column; gap: 2px; }
   .cta { padding: 24px 20px; }
 }

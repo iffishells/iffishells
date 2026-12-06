@@ -81,13 +81,32 @@
 \defaultfontfeatures{Ligatures=TeX}
 % Needed to manage math fonts
 \RequirePackage{unicode-math}
-% Needed to use icons from font-awesome
-\RequirePackage{fontawesome6}
+% Needed to use icons from font-awesome: version 6 where TeX Live has it
+% (2024 and later), otherwise version 5 with the version-6 icon names this
+% class uses mapped onto their version-5 names.
+\IfFileExists{fontawesome6.sty}{%
+  \RequirePackage{fontawesome6}%
+}{%
+  \RequirePackage{fontawesome5}%
+  \providecommand{\faHouseChimney}{\faHome}%
+  \providecommand{\faSquareGithub}{\faGithubSquare}%
+  \providecommand{\faXTwitter}{\faTwitter}%
+  \providecommand{\faCakeCandles}{\faBirthdayCake}%
+  \providecommand{\faSquareWhatsapp}{\faWhatsappSquare}%
+  \providecommand{\faSquareXing}{\faXingSquare}%
+}
 \RequirePackage{accsupp}
+% Needed to keep a section heading on the same page as the start of its content
+\RequirePackage{needspace}
 \defaultfontfeatures{
   Renderer=HarfBuzz,
 }
-\setmainfont{Source Sans 3}[
+% Body font: Source Sans 3, or its predecessor Source Sans Pro (shipped with
+% TeX Live) where Source Sans 3 is not installed. The two look the same.
+\IfFontExistsTF{Source Sans 3}
+  {\def\acv@bodyfontname{Source Sans 3}}
+  {\def\acv@bodyfontname{Source Sans Pro}}
+\expandafter\setmainfont\expandafter{\acv@bodyfontname}[
   UprightFont=*,
   ItalicFont=* Italic,
   BoldFont=* Bold,
@@ -95,7 +114,7 @@
   FontFace={l}{n}{Font=* Light},
   FontFace={l}{it}{Font=* Light Italic},
 ]
-\setsansfont{Source Sans 3}[
+\expandafter\setsansfont\expandafter{\acv@bodyfontname}[
   UprightFont=*,
   ItalicFont=* Italic,
   BoldFont=* Bold,
@@ -713,6 +732,8 @@
 % Define a section for CV
 % Usage: \cvsection{<section-title>}
 \newcommand{\cvsection}[1]{%
+  % Move to the next page if the heading would otherwise sit alone at the bottom
+  \needspace{6\baselineskip}%
   \vspace{\acvSectionTopSkip}
   \sectionstyle{#1}
   \phantomsection

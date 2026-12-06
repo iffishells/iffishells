@@ -291,8 +291,6 @@ img { max-width: 100%; }
 }
 .count { color: var(--muted); font-size: 0.85rem; font-weight: 500; font-stretch: 100%; }
 
-.intro-line { color: var(--ink-2); font-size: 1.05rem; margin-bottom: 36px; }
-
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .btn {
@@ -866,22 +864,7 @@ img { max-width: 100%; }
   gap: 12px;
 }
 .skill-name { font-weight: 600; color: var(--ink); }
-.skill-level {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  flex-shrink: 0;
-  color: var(--muted);
-  font-size: 0.78rem;
-}
 .skill-desc { grid-column: 2; margin: 2px 0 0; color: var(--muted); font-size: 0.88rem; line-height: 1.5; }
-
-.meter { display: inline-flex; gap: 3px; }
-.meter i { width: 16px; height: 8px; border: 1.5px solid var(--ink); }
-.meter[data-level="1"] i:nth-child(-n+1),
-.meter[data-level="2"] i:nth-child(-n+2),
-.meter[data-level="3"] i:nth-child(-n+3),
-.meter[data-level="4"] i:nth-child(-n+4) { background: var(--ink); }
 
 /* ==========================================================================
    Contact
@@ -1009,8 +992,9 @@ img { max-width: 100%; }
 
 @media (max-width: 860px) {
   .profile { grid-template-columns: 1fr; }
-  .profile-side { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; order: 2; }
-  .profile-main { order: 1; }
+  /* Photo and facts come first, so the portrait is on the first screen of a phone */
+  .profile-side { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; }
+  .profile-main { margin-top: 24px; }
   .facts { margin-top: 0; }
   .interests, .highlights, .skills-grid, .contact { grid-template-columns: 1fr; }
   .project { grid-template-columns: 1fr; }
@@ -1026,8 +1010,13 @@ img { max-width: 100%; }
   .page > :first-child { margin-top: 24px; }
   .page-hero { min-height: 170px; padding: 22px 20px; margin-bottom: 28px; }
   .page-hero::after { left: 20px; }
-  .profile-side { grid-template-columns: 1fr; }
-  .portrait { max-width: 220px; }
+  .profile-side { grid-template-columns: 112px 1fr; gap: 14px; }
+  .portrait { max-width: 112px; }
+  .facts { padding: 12px 14px; }
+  .stats { grid-template-columns: 1fr; gap: 2px; padding-bottom: 10px; }
+  .stats div { flex-direction: row; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .stats dd { font-size: 1.15rem; }
+  .facts-links { margin-top: 8px; }
   .org { grid-template-columns: 1fr; gap: 12px; }
   .org-logo { width: 64px; height: 64px; font-size: 0.85rem; }
   .kv { grid-template-columns: 1fr; gap: 0; }
@@ -1039,7 +1028,6 @@ img { max-width: 100%; }
   .diagram { padding: 16px; }
   .diagram .diagram-wide { display: none; }
   .diagram .diagram-narrow { display: block; }
-  .skill-top { flex-direction: column; gap: 2px; }
   .cta { padding: 24px 20px; }
 }
 

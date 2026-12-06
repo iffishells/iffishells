@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <!-- Change ?v= on style.css and script.js whenever either file changes, so browsers
        fetch the new copy instead of pairing this page with an old cached one. -->
-  <link rel="stylesheet" href="style.css?v=20261206">
+  <link rel="stylesheet" href="style.css?v=20261206b">
   <script>
     document.documentElement.classList.add('js');
     try {
@@ -101,7 +101,7 @@
           <img class="portrait portrait-photo" src="images/profile.jpg" alt="Muhammad Iftikhar" width="200" height="200">
           <div class="facts">
             <dl class="stats">
-              <div><dt>Publication</dt><dd>1</dd></div>
+              <div><dt>M.S. scholarship</dt><dd>Full</dd></div>
               <div><dt>Years in industry</dt><dd>3</dd></div>
               <div><dt>M.S. GPA</dt><dd>4.3<small>/4.5</small></dd></div>
             </dl>
@@ -200,6 +200,9 @@
         </div>
       </section>
 
+      <!-- NEWS: hidden until there is news that is not already in Highlights, so the
+           home page does not say the same thing twice. To show it, remove the comment
+           markers and keep the newest item first.
       <section class="block" id="news" aria-labelledby="news-h">
         <h2 class="block-title" id="news-h">News</h2>
         <ul class="news">
@@ -208,18 +211,9 @@
             <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
             <p><strong>Publication:</strong> Paper on asynchronous orbit-level federated learning for LEO satellite constellations published at the KICS Fall Conference 2026.</p>
           </li>
-          <li>
-            <time datetime="2025-10">2025/10</time>
-            <i class="fa-solid fa-code" aria-hidden="true"></i>
-            <p><strong>Code release:</strong> <a href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge">PyTorch re-implementation of SplitGP</a>, a federated split learning method (IEEE TMC 2024).</p>
-          </li>
-          <li>
-            <time datetime="2025-09">2025/09</time>
-            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
-            <p><strong>Joined:</strong> the WIN Lab at Kyung Hee University as an M.S. student on a fully funded scholarship.</p>
-          </li>
         </ul>
       </section>
+      -->
 
       <!-- JOURNEY: photos of the lab, conferences and events, newest first.
            1. Put each photo in docs/images/ (JPG, about 1600 px wide, under 500 KB).
@@ -289,6 +283,23 @@
           </li>
         </ol>
       </section>
+
+      <section class="block" aria-labelledby="pubs-prep">
+        <h2 class="block-title" id="pubs-prep">In Preparation <span class="count">1</span></h2>
+        <ol class="pubs">
+          <li class="pub">
+            <span class="pid">P1</span>
+            <div>
+              <h3 class="pub-title">Asynchronous Split Federated Learning (ASFL) in LEO Satellite Constellations</h3>
+              <p class="pub-venue">Manuscript in preparation · Wireless Intelligent Networks Lab, Kyung Hee University</p>
+              <div class="badges">
+                <span class="badge">In preparation</span>
+                <span class="badge">Follow-up to D1</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
     </section>
 
     <!-- ===================== PROJECTS ===================== -->
@@ -305,15 +316,17 @@
           </div>
           <div class="project-body">
             <p class="project-meta"><span>WIN Lab · 2026</span><span class="status status-live">Ongoing</span></p>
-            <h2>Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations</h2>
+            <h2>Federated and Split Learning over LEO Satellite Constellations</h2>
             <p class="project-role">M.S. research · Wireless Intelligent Networks Lab</p>
             <p>
               Federated learning across a LEO satellite constellation, where satellites reach the ground
-              only in short, intermittent windows. The work proposes an asynchronous, orbit-level
-              scheme for aggregating model updates, presented at the KICS Fall Conference 2026.
+              only in short, intermittent windows. The first part, an asynchronous, orbit-level scheme
+              for aggregating model updates, was presented at the KICS Fall Conference 2026. The
+              follow-up, asynchronous split federated learning (ASFL) across the constellation, is in
+              preparation.
             </p>
             <ul class="chips">
-              <li>Federated learning</li><li>LEO satellites</li><li>Asynchronous aggregation</li><li>PyTorch</li>
+              <li>Federated learning</li><li>Split learning</li><li>LEO satellites</li><li>Asynchronous aggregation</li><li>PyTorch</li>
             </ul>
             <a class="more" href="#publications">View publication</a>
           </div>
@@ -382,18 +395,39 @@
           <div class="project-body">
             <p class="project-meta"><span>Sep – Oct 2025</span><span class="status">Completed</span></p>
             <h2>SplitGP re-implemented in PyTorch</h2>
-            <p class="project-role">Re-implementation of <a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a>: federated split learning with joint personalization and generalization</p>
+            <p class="project-role">Re-implementation of <a href="https://doi.org/10.1109/TMC.2023.3331690">Han et al., IEEE TMC 2024</a>, co-authored by my advisor Prof. Minseok Choi: federated split learning with joint personalization and generalization</p>
             <p>
               Clients train a feature extractor with an auxiliary classifier for personalization; the
               server trains the remaining layers for generalization. At inference, clients offload
-              low-confidence samples to the server by an entropy threshold. Includes sweeps over the
-              personalization weight λ, the loss weight γ and the entropy threshold on non-IID MNIST,
-              Fashion-MNIST and CIFAR-10 (VGG-11).
+              low-confidence samples to the server by an entropy threshold. Compares SplitGP with
+              FedAvg, fully personalized and multi-exit baselines as the share of out-of-distribution
+              test samples grows, with sweeps over the personalization weight λ, the loss weight γ and
+              the entropy threshold on non-IID MNIST, Fashion-MNIST and CIFAR-10 (VGG-11).
             </p>
             <ul class="chips">
               <li>Federated split learning</li><li>Non-IID data</li><li>PyTorch</li><li>VGG-11</li><li>CIFAR-10</li>
             </ul>
             <a class="more" href="https://github.com/iffishells/FL-JointPG--inference-stage-optimization-WirelessEdge"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media project-media-art" style="--art-x: 18%">
+            <span class="media-label"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i> Pashto text-to-speech</span>
+          </div>
+          <div class="project-body">
+            <p class="project-meta"><span>FAST-NUCES · 2021 – 2022</span><span class="status">Completed</span></p>
+            <h2>Text-to-Speech Synthesis for Pashto</h2>
+            <p class="project-role">B.S. final-year project · FAST-NUCES Peshawar</p>
+            <p>
+              A text-to-speech system for Pashto, a language with few speech resources: text
+              preprocessing for the Pashto script and a synthesis model trained on recorded Pashto
+              speech, delivered as a Python pipeline with a demonstration notebook.
+            </p>
+            <ul class="chips">
+              <li>Speech synthesis</li><li>Low-resource languages</li><li>Python</li>
+            </ul>
+            <a class="more" href="https://github.com/iffishells/Pushto-TTS-FYP"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
           </div>
         </article>
       </div>
@@ -452,6 +486,26 @@
           </div>
         </div>
       </article>
+
+      <article class="org">
+        <span class="org-logo" aria-hidden="true">PGC</span>
+        <div class="org-main">
+          <header class="org-head">
+            <h2>Punjab College</h2>
+            <p>Islamabad, Pakistan</p>
+          </header>
+          <div class="role-row">
+            <p class="when">2016 – 2018</p>
+            <div>
+              <h3>Intermediate (Pre-Engineering) <span class="medal"><i class="fa-solid fa-award" aria-hidden="true"></i> Partial scholarship</span></h3>
+              <dl class="kv">
+                <dt>Scholarship</dt><dd>Partial scholarship</dd>
+                <dt>Result</dt><dd>908 / 1100 marks, grade A-1 (BISE Rawalpindi, 2018)</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </article>
     </section>
 
     <!-- ===================== EXPERIENCE ===================== -->
@@ -476,7 +530,7 @@
               <p class="org-link"><a href="https://sites.google.com/view/minseokchoi">WIN Lab</a></p>
               <ul class="bullets">
                 <li>Research on federated split learning: splitting models between resource-limited edge clients and a server so that clients can train collaboratively with less on-device computation.</li>
-                <li>Proposed an asynchronous, orbit-level federated learning scheme for LEO satellite constellations (KICS Fall Conference 2026).</li>
+                <li>Proposed an asynchronous, orbit-level federated learning scheme for LEO satellite constellations (KICS Fall Conference 2026); a follow-up on asynchronous split federated learning (ASFL) across the constellation is in preparation.</li>
                 <li>Designing communication-efficient distributed training, such as gradient compression and split learning with federated distillation, to reduce uplink and downlink cost.</li>
                 <li>Evaluating robustness to non-IID data, client dropout and device mobility with simulation frameworks built in PyTorch and TensorFlow Federated.</li>
               </ul>
@@ -523,6 +577,8 @@
                 <li>Team lead on AI infrastructure projects: built auto-scaling AI microservices and distributed model deployment on GKE Autopilot with L4 GPUs for high-throughput, low-latency inference.</li>
                 <li>Combined audio, video and text for multimodal multitask learning and retrieval-augmented generation (RAG); deployed Vision Transformer, Audio Spectrogram Transformer and Stable Diffusion models.</li>
                 <li>Applied generative modeling, including conditional flow matching and Stable Diffusion, and fine-tuned local LLMs for domain-specific tasks.</li>
+                <li>Architected the backend around the models: FastAPI and Django services, vector search with FAISS, Pinecone and Weaviate, and Vertex AI, Docker and Kubernetes on Google Cloud.</li>
+                <li>Built the video and audio analytics that drive sound placement, including scene detection with PySceneDetect, BASSL and TRACE.</li>
               </ul>
             </div>
           </div>
@@ -542,7 +598,8 @@
               <h3>AI Consultant</h3>
               <ul class="bullets">
                 <li>Researched model quantization for on-device LLMs, and replaced third-party AI APIs with in-house models to cut cloud costs.</li>
-                <li>Led AI features for mobile apps: face swapping, image enhancement, YOLO-based detection and diffusion-based text-to-image generation.</li>
+                <li>Led AI features for mobile apps from prototype to release: face swapping, image enhancement, image scanning and classification, YOLO-based detection and diffusion-based text-to-image generation.</li>
+                <li>Built the cloud inference services behind them on AWS Lambda and Amazon EKS with CI/CD pipelines, and mentored the app developers integrating the models.</li>
               </ul>
             </div>
           </div>
@@ -561,8 +618,9 @@
             <div>
               <h3>Machine Learning Engineer</h3>
               <ul class="bullets">
-                <li>Deployed CNN-based leak detection on Raspberry Pi edge devices with TensorFlow Lite (NolixAI).</li>
-                <li>Built an LLM-based retrieval-augmented chatbot with FastAPI, Pinecone and AWS (Oddson).</li>
+                <li>Deployed CNN-based leak detection on Raspberry Pi edge devices with TensorFlow Lite, for embedded automation (NolixAI).</li>
+                <li>Built an LLM-based retrieval-augmented chatbot with FastAPI, Pinecone, MongoDB, Redis and AWS (Oddson).</li>
+                <li>Built vehicle data collection with ML-based price prediction, risk analysis and recommendation (Caroogle).</li>
               </ul>
             </div>
           </div>
@@ -582,7 +640,8 @@
               <h3>AI Research Engineer</h3>
               <ul class="bullets">
                 <li>Built end-to-end time-series forecasting pipelines for manufacturing supply chains with ARIMA, XGBoost, DeepAR, TCN, LSTM, Temporal Fusion Transformer and Informer models.</li>
-                <li>Collected and analysed accelerometer data for anomaly detection in Industry 4.0 equipment monitoring.</li>
+                <li>Collected and analysed accelerometer data for anomaly detection and for identifying the production phases of tool-making machines (Industry 4.0 equipment monitoring).</li>
+                <li>Developed generative-AI pipelines for automated reporting.</li>
               </ul>
             </div>
           </div>
@@ -591,47 +650,36 @@
     </section>
 
     <!-- ===================== SKILLS ===================== -->
-    <!-- Each skill's level is set twice: the word (Basic / Intermediate / Advanced / Expert)
-         and data-level="1" to "4" on its meter, which fills that many boxes. Keep them in step. -->
+    <!-- Each skill carries one line saying where it was used; that is the evidence, so
+         there are no self-assigned levels. Research interests live on the home page. -->
     <section class="page" id="skills" data-title="Skills · Muhammad Iftikhar">
       <header class="page-hero" style="--art-x: 88%">
         <h1 tabindex="-1">Skills</h1>
-        <p>Tools and methods I use</p>
+        <p>Tools and methods I use, and where I used them</p>
       </header>
-      <p class="intro-line">Each skill is rated on four levels: Basic, Intermediate, Advanced and Expert.</p>
 
       <div class="skills-grid">
         <section class="skill-cat" aria-labelledby="sk-research">
-          <h2 id="sk-research"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research Areas</h2>
+          <h2 id="sk-research"><i class="fa-solid fa-flask" aria-hidden="true"></i> Methods</h2>
           <ul class="skills">
             <li class="skill">
-              <span class="skill-ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">Federated &amp; split learning</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
-              <p class="skill-desc">Client–server model splitting, non-IID data and client dropout</p>
-            </li>
-            <li class="skill">
-              <span class="skill-ico"><i class="fa-solid fa-compress" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">Communication-efficient learning</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
-              <p class="skill-desc">Gradient compression and federated distillation</p>
-            </li>
-            <li class="skill">
               <span class="skill-ico"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">Edge &amp; on-device AI</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Edge &amp; on-device AI</span></div>
               <p class="skill-desc">Quantization and on-device inference with TensorFlow Lite, ONNX Runtime and TensorRT</p>
             </li>
             <li class="skill">
               <span class="skill-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">LLMs &amp; RAG</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">LLMs &amp; RAG</span></div>
               <p class="skill-desc">Retrieval-augmented chatbots and fine-tuned local LLMs</p>
             </li>
             <li class="skill">
               <span class="skill-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">Generative models</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Generative models</span></div>
               <p class="skill-desc">Stable Diffusion and conditional flow matching</p>
             </li>
             <li class="skill">
               <span class="skill-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">Time-series forecasting</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Time-series forecasting</span></div>
               <p class="skill-desc">ARIMA, XGBoost, DeepAR, TCN, Temporal Fusion Transformer and Informer</p>
             </li>
           </ul>
@@ -642,22 +690,22 @@
           <ul class="skills">
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">PyTorch</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">PyTorch</span></div>
               <p class="skill-desc">Federated split learning simulations and the SplitGP re-implementation</p>
             </li>
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">TensorFlow</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">TensorFlow</span></div>
               <p class="skill-desc">Production models and TensorFlow Lite deployment on edge devices</p>
             </li>
             <li class="skill">
-              <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">TensorFlow Federated</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <span class="skill-ico"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></span>
+              <div class="skill-top"><span class="skill-name">TensorFlow Federated</span></div>
               <p class="skill-desc">Federated learning simulation under non-IID data and client dropout</p>
             </li>
             <li class="skill">
               <span class="skill-ico skill-emoji" aria-hidden="true">🤗</span>
-              <div class="skill-top"><span class="skill-name">Hugging Face</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Hugging Face</span></div>
               <p class="skill-desc">Transformers, diffusion models and LLM fine-tuning</p>
             </li>
           </ul>
@@ -668,22 +716,22 @@
           <ul class="skills">
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">Python</span><span class="skill-level">Expert <span class="meter" data-level="4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Python</span></div>
               <p class="skill-desc">Research code, ML pipelines and backend services</p>
             </li>
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">FastAPI</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">FastAPI</span></div>
               <p class="skill-desc">Model-serving APIs and RAG backends</p>
             </li>
             <li class="skill">
               <span class="skill-ico"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">SQL</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">SQL</span></div>
               <p class="skill-desc">Data extraction for forecasting and analytics pipelines</p>
             </li>
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">Git</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Git</span></div>
               <p class="skill-desc">Version control for research code and team projects</p>
             </li>
           </ul>
@@ -694,27 +742,27 @@
           <ul class="skills">
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">Docker</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Docker</span></div>
               <p class="skill-desc">Containerised training and inference services</p>
             </li>
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">Kubernetes</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Kubernetes</span></div>
               <p class="skill-desc">Auto-scaling GPU inference on GKE Autopilot</p>
             </li>
             <li class="skill">
               <img class="skill-ico" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/googlecloud/googlecloud-original.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">Google Cloud</span><span class="skill-level">Advanced <span class="meter" data-level="3" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Google Cloud</span></div>
               <p class="skill-desc">Vertex AI and GKE with L4 GPUs</p>
             </li>
             <li class="skill">
               <img class="skill-ico skill-ico-wide" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" width="22" height="22" loading="lazy">
-              <div class="skill-top"><span class="skill-name">AWS</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">AWS</span></div>
               <p class="skill-desc">Cloud inference services and RAG backends</p>
             </li>
             <li class="skill">
               <span class="skill-ico"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></span>
-              <div class="skill-top"><span class="skill-name">Ray</span><span class="skill-level">Intermediate <span class="meter" data-level="2" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></div>
+              <div class="skill-top"><span class="skill-name">Ray</span></div>
               <p class="skill-desc">Distributed Python workloads</p>
             </li>
           </ul>
@@ -779,13 +827,12 @@
         <a href="#publications">Publications</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-        <a href="https://github.com/iffishells/iffishells">Site source</a>
       </nav>
     </div>
   </footer>
 
   <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
-  <script src="script.js?v=20261206"></script>
+  <script src="script.js?v=20261206b"></script>
 </body>
 </html>

@@ -13,9 +13,12 @@
 % CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 %
 % Build:  ./build.sh
-% It makes two PDFs with LuaLaTeX (needed for the Source Sans 3 / Roboto fonts):
+% It makes two PDFs with LuaLaTeX (needed for the Source Sans 3 / Roboto fonts;
+% awesome-cv.cls falls back to Source Sans Pro and Font Awesome 5 on older TeX Live):
 %   main.pdf                          for applications, with personal.tex details
 %   ../docs/Muhammad_Iftikhar_CV.pdf  for the website, without them
+% The website copy is also rebuilt by GitHub Actions (.github/workflows/cv.yml)
+% on every push to main that changes this folder.
 
 
 %-------------------------------------------------------------------------------

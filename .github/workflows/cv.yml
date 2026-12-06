@@ -1,0 +1,68 @@
+# Rebuilds the website copy of the CV whenever its LaTeX source changes, so
+# docs/Muhammad_Iftikhar_CV.pdf can never fall behind cv/ again.
+#
+# The build is the public version from cv/build.sh (\publicversion defined, so
+# the git-ignored personal.tex is never needed). The result is committed back
+# to main and a GitHub Pages build is requested, because commits made with the
+# workflow token do not trigger one on their own.
+name: Build CV
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "cv/**"
+      - ".github/workflows/cv.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-cv
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Write the public-version wrapper
+        # Same as build.sh's -usepretex='\def\publicversion{}' -jobname=Muhammad_Iftikhar_CV,
+        # as a file so no shell quoting of backslashes is needed inside the action.
+        run: printf '%s\n' '\def\publicversion{}' '\input{main.tex}' > cv/Muhammad_Iftikhar_CV.tex
+
+      - name: Build with LuaLaTeX
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: Muhammad_Iftikhar_CV.tex
+          latexmk_use_lualatex: true
+
+      - name: Check the page count
+        # The CV is designed to fill exactly two pages; anything else is a layout regression.
+        run: |
+          pages=$(grep -oE 'Output written on [^(]*\([0-9]+ pages' cv/Muhammad_Iftikhar_CV.log | grep -oE '[0-9]+ pages' | grep -oE '[0-9]+')
+          echo "PDF has ${pages:-?} pages"
+          test "$pages" = "2"
+
+      - name: Commit the PDF to docs/
+        run: |
+          cp cv/Muhammad_Iftikhar_CV.pdf docs/Muhammad_Iftikhar_CV.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/Muhammad_Iftikhar_CV.pdf
+          git commit -m "Rebuild CV PDF from ${GITHUB_SHA::7}"
+          git push
+
+      - name: Request a GitHub Pages build
+        # Pages deploys from main, but a push made with GITHUB_TOKEN does not start
+        # a Pages build by itself; ask for one explicitly.
+        continue-on-error: true
+        run: |
+          curl -sS -f -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds"

@@ -30,6 +30,7 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 ## 📄 **Publications**
 
 - **M. Iftikhar** and M. Choi, "Asynchronous Orbit-Level Federated Learning in LEO Satellite Constellations," *Proc. KICS Fall Conference*, South Korea, Nov. 2026.
+- *In preparation:* asynchronous split federated learning (ASFL) in LEO satellite constellations.
 
 ## 💻 **Research Code**
 
@@ -41,6 +42,7 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 
 - **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · 🏆 Fully funded scholarship · WIN Lab, advisor Prof. Minseok Choi
 - **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Peshawar (2018 – 2022) · 🥇 Gold medal (semester GPA) · Certificate of Distinction (3rd position, Fall 2021) · Teaching Assistant, Theory of Automata (Fall 2021) · Final-year project: text-to-speech synthesis for Pashto
+- **Intermediate (Pre-Engineering)**, Punjab College, Islamabad, Pakistan (2016 – 2018) · Partial scholarship · 908/1100, grade A-1 (BISE Rawalpindi)
 
 ---
 
@@ -169,6 +171,6 @@ Focused on building AI systems for **Industry 4.0**, especially time-series fore
 
 # 🌍 **Connect With Me**
 - **Website:** https://iffishells.github.io/iffishells/  
-- **CV:** [Muhammad_Iftikhar_CV.pdf](docs/Muhammad_Iftikhar_CV.pdf)  
+- **CV:** [Muhammad_Iftikhar_CV.pdf](docs/Muhammad_Iftikhar_CV.pdf) — rebuilt from the LaTeX source in [cv/](cv/) by GitHub Actions on every push  
 - **LinkedIn:** https://www.linkedin.com/in/iffishells/  
 - **Email:** iffishells@gmail.com · m.iftikhar@khu.ac.kr (academic)  

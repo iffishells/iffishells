@@ -4,7 +4,7 @@
 I research **federated split learning** and **distributed learning** for resource-constrained devices and networks: how to split, schedule and aggregate model training across edge clients, servers and LEO satellites when bandwidth is limited, data is non-IID and connectivity is intermittent.
 Before graduate school I spent three years in industry as an AI/ML engineer, building and deploying models for multimodal AI, on-device inference and time-series forecasting.
 
-🎓 **Currently applying for PhD positions** in federated and distributed learning.
+🎓 **Currently applying for PhD positions** in federated and distributed learning, to start in the September 2027 intake.
 
 🌐 **[Website](https://iffishells.github.io/iffishells/)** · 📄 **[CV (PDF)](docs/Muhammad_Iftikhar_CV.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/iffishells/)** · ✉️ **iffishells@gmail.com** · 💻 **[GitHub](https://github.com/iffishells)**
 
@@ -41,7 +41,7 @@ Before graduate school I spent three years in industry as an AI/ML engineer, bui
 # 🎓 **Education**
 
 - **M.S. in Electronic Engineering**, Kyung Hee University, South Korea (Sep 2025 – Present) · 🏆 Fully funded scholarship · WIN Lab, advisor Prof. Minseok Choi
-- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Peshawar (2018 – 2022) · 🥇 Gold medal (semester GPA) · Certificate of Distinction (3rd position, Fall 2021) · Teaching Assistant, Theory of Automata (Fall 2021) · Final-year project: text-to-speech synthesis for Pashto
+- **B.S. in Computer Science**, National University of Computer and Emerging Sciences (FAST-NUCES), Pakistan (2018 – 2022) · 🥇 Gold medal (semester GPA) · Certificate of Distinction (3rd position, Fall 2021) · Teaching Assistant, Theory of Automata (Fall 2021) · Final-year project: text-to-speech synthesis for Pashto
 - **Intermediate (Pre-Engineering)**, Punjab College, Islamabad, Pakistan (2016 – 2018) · Partial scholarship · 908/1100, grade A-1 (BISE Rawalpindi)
 
 ---

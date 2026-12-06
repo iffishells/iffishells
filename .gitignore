@@ -1,3 +1,6 @@
 # Private documents (transcripts, IDs, certificates). This repo is public:
 # keep them out of git.
 documents/
+
+# Originals of the Journey photos; the web copies live in docs/images/
+memories/
